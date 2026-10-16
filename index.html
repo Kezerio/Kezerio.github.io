@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f0e7">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="КоМа Студия создаёт мобильные игры для Android. Русские шашки и Мелстрой Кликер доступны в RuStore.">
+  <meta name="description" content="Три игры КоМа Студии для Android: Русские шашки, Мелстрой Кликер и Мем Кликер: кубический арсенал. Доступны в RuStore.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="КоМа Студия | Игры для Android">
-  <meta property="og:description" content="Два разных ритма игры: спокойная стратегия и динамичный кликер. Скачать бесплатно в RuStore.">
+  <meta property="og:description" content="Стратегия, быстрый кликер и кубический арсенал. Три игры КоМа Студии для Android в RuStore.">
   <meta property="og:image" content="https://kezerio.github.io/og.png">
   <meta property="og:url" content="https://kezerio.github.io/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="КоМа Студия | Игры для Android">
-  <meta name="twitter:description" content="Русские шашки и Мелстрой Кликер для Android.">
+  <meta name="twitter:description" content="Русские шашки, Мелстрой Кликер и Мем Кликер: кубический арсенал для Android.">
   <meta name="twitter:image" content="https://kezerio.github.io/og.png">
   <title>КоМа Студия | Игры для Android</title>
-  <link rel="stylesheet" href="assets/koma.css?v=20260905-marquee">
-  <script src="assets/koma.js?v=20260905-play-pulse" defer></script>
+  <link rel="stylesheet" href="assets/koma.css?v=20261016-three-games">
+  <script src="assets/koma.js?v=20261016-three-games" defer></script>
   <script src="assets/back-button.js?v=20260905-marquee-history" defer></script>
 </head>
 <body>
@@ -45,7 +45,7 @@
   <main id="content">
     <section class="shell hero" id="top" aria-labelledby="hero-title">
       <div class="hero-copy reveal">
-        <p class="eyebrow" data-i18n="heroEyebrow">ANDROID / ДВА РИТМА / ОДНА СТУДИЯ</p>
+        <p class="eyebrow" data-i18n="heroEyebrow">ANDROID / ТРИ ИГРЫ / ОДНА СТУДИЯ</p>
         <h1 id="hero-title">
           <span class="hero-word hero-word--ink" data-i18n="heroWordOne">ВКЛЮЧАЙ</span>
           <span class="hero-word hero-word--lime" data-i18n="heroWordTwo">ЛОГИКУ.</span>
@@ -61,7 +61,7 @@
       <div class="game-console reveal" data-console>
         <div class="console-bar">
           <p class="console-kicker" data-i18n="selectorLabel">ВЫБОР РЕЖИМА / 01</p>
-          <span class="console-counter" data-stage-counter>01 / 02</span>
+          <span class="console-counter" data-stage-counter>01 / 03</span>
         </div>
         <div class="game-tabs" role="tablist" aria-label="Выберите игру" data-i18n-aria="selectorAria">
           <button class="game-tab is-active" id="tab-checkers" type="button" role="tab" aria-selected="true" aria-controls="game-stage" tabindex="0" data-game="checkers">
@@ -69,6 +69,9 @@
           </button>
           <button class="game-tab" id="tab-clicker" type="button" role="tab" aria-selected="false" aria-controls="game-stage" tabindex="-1" data-game="clicker">
             <span>02</span><strong data-i18n="tabClicker">ТАПАТЬ / КЛИКЕР</strong>
+          </button>
+          <button class="game-tab" id="tab-meme" type="button" role="tab" aria-selected="false" aria-controls="game-stage" tabindex="-1" data-game="meme">
+            <span>03</span><strong data-i18n="tabMeme">АРСЕНАЛ / МЕМЫ</strong>
           </button>
         </div>
         <div class="game-stage" id="game-stage" role="tabpanel" aria-live="polite" aria-labelledby="tab-checkers" data-game-stage data-tone="lime">
@@ -96,8 +99,8 @@
 
     <section class="shell games" id="games" aria-labelledby="games-title">
       <div class="section-head reveal">
-        <div><p class="section-code" data-i18n="gamesCode">ИГРЫ / 02</p><h2 id="games-title" data-i18n-html="gamesTitle">Выберите<br><i>свой темп.</i></h2></div>
-        <p data-i18n="gamesIntro">Две игры с разным характером. Обе доступны для Android в RuStore.</p>
+        <div><p class="section-code" data-i18n="gamesCode">ИГРЫ / 03</p><h2 id="games-title" data-i18n-html="gamesTitle">Выберите<br><i>свой темп.</i></h2></div>
+        <p data-i18n="gamesIntro">Три игры с разным характером. Выбирайте стратегию, быстрый кликер или кубический арсенал в RuStore.</p>
       </div>
 
       <div class="game-list">
@@ -128,6 +131,21 @@
           </div>
           <a class="game-open" href="https://www.rustore.ru/catalog/app/com.mellstroy.clicker" target="_blank" rel="noopener noreferrer" aria-label="Открыть Мелстрой Кликер в RuStore" data-i18n-aria="clickerOpen" data-magnetic>↗</a>
         </article>
+
+        <article class="game-card reveal" data-tone="sky" id="meme-clicker">
+          <span class="game-index">03 / ARSENAL</span>
+          <div class="game-visual" data-tilt-card>
+            <img src="assets/games/meme-clicker.png" width="512" height="512" loading="lazy" alt="Иконка игры Мем Кликер: кубический арсенал" data-i18n-alt="memeAlt">
+          </div>
+          <div class="game-content">
+            <span class="tag" data-i18n="memeTag">Кликер · арсенал</span>
+            <h3 data-i18n="memeTitle">Мем Кликер: кубический арсенал</h3>
+            <p class="game-description" data-i18n="memeDescription">Сражайтесь с кубическими противниками, собирайте оружие и улучшайте арсенал. Открывайте карты, выполняйте задания и пробуйте пять мини-игр.</p>
+            <div class="game-meta" aria-label="Особенности игры" data-i18n-aria="featuresLabel"><span data-i18n="memeFeatureOne">Оружие и улучшения</span><span data-i18n="memeFeatureTwo">Карты и задания</span><span data-i18n="memeFeatureThree">5 мини-игр</span></div>
+            <a class="game-policy" href="meme-clicker-privacy/" data-i18n="memePrivacyLink">Политика игры «Мем Кликер»</a>
+          </div>
+          <a class="game-open" href="https://www.rustore.ru/catalog/app/studio.koma.memeclicker" target="_blank" rel="noopener noreferrer" aria-label="Открыть Мем Кликер: кубический арсенал в RuStore" data-i18n-aria="memeOpen" data-magnetic>↗</a>
+        </article>
       </div>
     </section>
 
@@ -152,6 +170,7 @@
       <div class="footer-links">
         <a href="site-privacy/" data-site-privacy-link data-i18n="privacyLink">Политика сайта</a>
         <a href="russian-checkers-privacy/" data-i18n="checkersPrivacyLink">Политика игры «Шашки»</a>
+        <a href="meme-clicker-privacy/" data-i18n="memePrivacyLink">Политика игры «Мем Кликер»</a>
         <a href="app-ads.txt">app-ads.txt</a>
       </div>
     </div>

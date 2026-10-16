@@ -4,7 +4,7 @@
   var translations = {
     ru: {
       title: 'КоМа Студия | Игры для Android',
-      description: 'КоМа Студия создаёт мобильные игры для Android. Русские шашки и Мелстрой Кликер доступны в RuStore.',
+      description: 'Три игры КоМа Студии для Android: Русские шашки, Мелстрой Кликер и Мем Кликер: кубический арсенал. Доступны в RuStore.',
       skip: 'К содержанию',
       brandLabel: 'Запустить игровой импульс и вернуться наверх',
       brandStatus: 'Игровой импульс запущен',
@@ -13,7 +13,7 @@
       navGames: 'Игры',
       navContact: 'Обратная связь',
       navPortfolio: 'Портфолио',
-      heroEyebrow: 'ANDROID / ДВА РИТМА / ОДНА СТУДИЯ',
+      heroEyebrow: 'ANDROID / ТРИ ИГРЫ / ОДНА СТУДИЯ',
       heroWordOne: 'ВКЛЮЧАЙ',
       heroWordTwo: 'ЛОГИКУ.',
       heroWordThree: 'ИЛИ АЗАРТ.',
@@ -24,9 +24,19 @@
       selectorAria: 'Выберите игру',
       tabCheckers: 'ДУМАТЬ / ШАШКИ',
       tabClicker: 'ТАПАТЬ / КЛИКЕР',
-      gamesCode: 'ИГРЫ / 02',
+      tabMeme: 'АРСЕНАЛ / МЕМЫ',
+      memeAlt: 'Иконка игры Мем Кликер: кубический арсенал',
+      memeTag: 'Кликер · арсенал',
+      memeTitle: 'Мем Кликер: кубический арсенал',
+      memeDescription: 'Сражайтесь с кубическими противниками, собирайте оружие и улучшайте арсенал. Открывайте карты, выполняйте задания и пробуйте пять мини-игр.',
+      memeFeatureOne: 'Оружие и улучшения',
+      memeFeatureTwo: 'Карты и задания',
+      memeFeatureThree: '5 мини-игр',
+      memeOpen: 'Открыть Мем Кликер: кубический арсенал в RuStore',
+      memePrivacyLink: 'Политика игры «Мем Кликер»',
+      gamesCode: 'ИГРЫ / 03',
       gamesTitle: 'Выберите<br><i>свой темп.</i>',
-      gamesIntro: 'Две игры с разным характером. Обе доступны для Android в RuStore.',
+      gamesIntro: 'Три игры с разным характером. Выбирайте стратегию, быстрый кликер или кубический арсенал в RuStore.',
       featuresLabel: 'Особенности игры',
       checkersAlt: 'Иконка игры Русские шашки',
       checkersTag: 'Стратегия · 0+',
@@ -79,6 +89,13 @@
           sticker: 'СНАЧАЛА ХОД',
           linkLabel: 'Открыть в RuStore'
         },
+        meme: {
+          title: 'Мем Кликер: кубический арсенал',
+          description: 'Сражайтесь с кубическими противниками, улучшайте оружие, открывайте карты и играйте в пять мини-игр.',
+          tag: 'КЛИКЕР · АРСЕНАЛ',
+          sticker: 'СОБЕРИ АРСЕНАЛ',
+          linkLabel: 'Открыть в RuStore'
+        },
         clicker: {
           title: 'Мелстрой Кликер',
           description: 'Быстрый кликер с уровнями, наградами, коллекциями и постоянным прогрессом.',
@@ -90,7 +107,7 @@
     },
     en: {
       title: 'KoMa Studio | Android Games',
-      description: 'KoMa Studio creates Android games. Russian Checkers and Mellstroy Clicker are available on RuStore.',
+      description: 'KoMa Studio creates Android games: Russian Checkers, Mellstroy Clicker and Meme Clicker: Cubic Arsenal. Available on RuStore.',
       skip: 'Skip to content',
       brandLabel: 'Trigger the play pulse and return to the top',
       brandStatus: 'Play pulse triggered',
@@ -99,7 +116,7 @@
       navGames: 'Games',
       navContact: 'Feedback',
       navPortfolio: 'Portfolio',
-      heroEyebrow: 'ANDROID / TWO PACES / ONE STUDIO',
+      heroEyebrow: 'ANDROID / THREE GAMES / ONE STUDIO',
       heroWordOne: 'SWITCH ON',
       heroWordTwo: 'LOGIC.',
       heroWordThree: 'OR MOMENTUM.',
@@ -110,9 +127,19 @@
       selectorAria: 'Choose a game',
       tabCheckers: 'THINK / CHECKERS',
       tabClicker: 'TAP / CLICKER',
-      gamesCode: 'GAMES / 02',
+      tabMeme: 'ARSENAL / MEMES',
+      memeAlt: 'Meme Clicker: Cubic Arsenal game icon',
+      memeTag: 'Clicker · arsenal',
+      memeTitle: 'Meme Clicker: Cubic Arsenal',
+      memeDescription: 'Battle cubic enemies, collect weapons and upgrade your arsenal. Unlock maps, complete quests and try five mini-games.',
+      memeFeatureOne: 'Weapons and upgrades',
+      memeFeatureTwo: 'Maps and quests',
+      memeFeatureThree: '5 mini-games',
+      memeOpen: 'Open Meme Clicker: Cubic Arsenal on RuStore',
+      memePrivacyLink: 'Meme Clicker privacy policy',
+      gamesCode: 'GAMES / 03',
       gamesTitle: 'Choose<br><i>your pace.</i>',
-      gamesIntro: 'Two games with different personalities. Both are available for Android on RuStore.',
+      gamesIntro: 'Three games with different personalities. Choose strategy, fast tapping or a cubic arsenal on RuStore.',
       featuresLabel: 'Game features',
       checkersAlt: 'Russian Checkers game icon',
       checkersTag: 'Strategy · 0+',
@@ -165,6 +192,13 @@
           sticker: 'THINK FIRST',
           linkLabel: 'Open on RuStore'
         },
+        meme: {
+          title: 'Meme Clicker: Cubic Arsenal',
+          description: 'Battle cubic enemies, upgrade weapons, unlock maps and play five mini-games.',
+          tag: 'CLICKER · ARSENAL',
+          sticker: 'BUILD YOUR ARSENAL',
+          linkLabel: 'Open on RuStore'
+        },
         clicker: {
           title: 'Mellstroy Clicker',
           description: 'A fast clicker with levels, rewards, collections and steady progress.',
@@ -178,14 +212,21 @@
 
   var games = {
     checkers: {
-      counter: '01 / 02',
+      counter: '01 / 03',
       tone: 'lime',
       tabId: 'tab-checkers',
       icon: 'https://static.rustore.ru/imgproxy/S_-r8M7lbxUd-ukBQhzLB4ZWll-Zy1n79whHn_9-prg/preset:vk_og_img/plain/https://static.rustore.ru/2026/8/10/66/apk/2063745241/content/ICON/3715ad90-2285-4666-ab97-f5ab9533d7c9.png@webp',
       href: 'https://www.rustore.ru/catalog/app/com.koma.russiancheckers'
     },
+    meme: {
+      counter: '03 / 03',
+      tone: 'sky',
+      tabId: 'tab-meme',
+      icon: 'assets/games/meme-clicker.png',
+      href: 'https://www.rustore.ru/catalog/app/studio.koma.memeclicker'
+    },
     clicker: {
-      counter: '02 / 02',
+      counter: '02 / 03',
       tone: 'coral',
       tabId: 'tab-clicker',
       icon: 'https://static.rustore.ru/imgproxy/599ypp7QAMEqnysWEGfSeEv78ctYdh4lO70l325EHQc/preset:vk_og_img/plain/https://static.rustore.ru/2026/3/27/b9/apk/2063703643/content/ICON/18bff51e-37ce-4ab2-9416-0dfbde1bba7f.png@webp',
