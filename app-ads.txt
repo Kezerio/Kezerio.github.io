@@ -2985,3 +2985,15 @@ upravel.com, 1091416961, DIRECT
 ushareit.com, 1091416961, DIRECT
 vk_eu.rtb.rtblab.net, 1091416961, DIRECT
 zmaticoo.com, 1091416961, DIRECT
+
+# Yandex Ads case-preserving account IDs
+media.net, 8cu132ud6, RESELLER
+media.net, 8cu12aq1y, RESELLER
+sharethrough.com, bxzzb1br, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, r9B1MG7E, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, bc6d1whs, RESELLER, d53b998a7bd4ecd2
+themediagrid.com, WS2D8N, RESELLER, 35d5010d7789b49d
+sharethrough.com, ibazay96, RESELLER, d53b998a7bd4ecd2
+media.net, 8CU5L226O, RESELLER
+ushareit.com, LC7dc692567a127a57, RESELLER
+media.net, 8cu9b72o6, RESELLER
