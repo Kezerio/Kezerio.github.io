@@ -2952,3 +2952,36 @@ pubnative.net, 1018531, RESELLER, d641df8625486a7b
 sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
 genieesspv.jp, s39, RESELLER
+
+# VK Ads publisher 1091416961
+admixer.com, 1091416961, RESELLER
+ads.sber.ru, 1091416961, DIRECT
+ads.vk.com, 1091416961, DIRECT
+adwmg.com, 1091416961, RESELLER
+betweendigital.ru, 1091416961, DIRECT
+bid.mindtos, 1091416961, DIRECT
+bidease.com, 1091416961, DIRECT
+bigo.sg, 1091416961, RESELLER
+buzzoola.com/ru/, 1091416961, DIRECT
+byyd.me, 1091416961, DIRECT
+dsp.videolink.host, 1091416961, DIRECT
+gamoshi.io, 267-b4800, RESELLER
+hybrid.ai, 1091416961, DIRECT
+ignitemediatech.com, 1091416961, RESELLER
+lacunaads.com, 1091416961, DIRECT
+lbs-ru1.ads.betweendigital.com, 1091416961, DIRECT
+mediasniper.ru, 1091416961, DIRECT
+mintegral.com, 1091416961, DIRECT
+ozon.ru, 1091416961, DIRECT
+persona.ly, 1091416961, DIRECT
+pubmatic.com, 1091416961, RESELLER
+rtb.dvgroup.com, 1091416961, DIRECT
+rtb.zentotem.net, 1091416961, DIRECT
+sape.ru, 1091416961, DIRECT
+soloway.ru, 1091416961, DIRECT
+ssp.al-adtech.com, 1091416961, DIRECT
+target.vk.ru, 1091416961, DIRECT
+upravel.com, 1091416961, DIRECT
+ushareit.com, 1091416961, DIRECT
+vk_eu.rtb.rtblab.net, 1091416961, DIRECT
+zmaticoo.com, 1091416961, DIRECT
