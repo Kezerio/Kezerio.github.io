@@ -267,7 +267,7 @@ telaria.com,l58g7-7ga99,RESELLER,1a4e959a1b50034a
 bold-win.com, 1117, RESELLER, 71746737d0bab951
 acexchange.co.kr, 1854269911, RESELLER
 conversantmedia.com, 42094, RESELLER, 03113cd04947736d
-axonix.com, 59204, reseller
+axonix.com, 59204, RESELLER
 improvedigital.com, 2657, RESELLER
 appnexus.com,12616,RESELLER,f5ab79cb980f11d1
 trustedstack.com, TS677PGY3, RESELLER
@@ -456,7 +456,7 @@ video.unrulymedia.com, 201313863, RESELLER
 sharethrough.com, 1leEveR6, RESELLER
 smartadserver.com, 3262, RESELLER, 060d053dcf45cbf3
 carliba.io, 184103, RESELLER
-zmaticoo.com ,114122,RESELLER
+zmaticoo.com, 114122, RESELLER
 risecodes.com, 66b89f832f275900013903e2, RESELLER
 openx.com, 537140323, RESELLER, 6a698e2ec38604c6
 sonobi.com,87555b1b39,RESELLER,d1a215d9eb5aee9e
@@ -2997,3 +2997,9 @@ sharethrough.com, ibazay96, RESELLER, d53b998a7bd4ecd2
 media.net, 8CU5L226O, RESELLER
 ushareit.com, LC7dc692567a127a57, RESELLER
 media.net, 8cu9b72o6, RESELLER
+
+# Start.io updated seller records
+Media.net, 8CU9B72O6, RESELLER
+rubiconproject.com, 13510, RESELLER
+dauup.com, 34249, RESELLER, 4daba13e2b0dfd92
+plusoneads.com, startio, RESELLER
