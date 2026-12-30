@@ -1,68 +1,340 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f0e7">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Website privacy policy for KoMa Studio.">
-  <title>Website Privacy Policy | KoMa Studio</title>
-  <link rel="stylesheet" href="../assets/legal.css?v=20260905-play-pulse">
-  <script src="../assets/legal.js?v=20260905-play-pulse" defer></script>
-  <script src="../assets/back-button.js?v=20260905-marquee-history" defer></script>
-</head>
-<body>
-  <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
-  <a class="skip-link" href="#legal-content">Skip to content</a>
-  <header class="legal-header">
-    <div class="shell legal-nav">
-      <a class="legal-brand" href="../?lang=en"><span aria-hidden="true">K:\</span>KOMA / PLAYLAB</a>
-      <div class="legal-actions"><span class="legal-type">LEGAL / SITE PRIVACY</span><nav class="legal-language" aria-label="Language selection"><a href="./">RU</a><a class="is-active" href="en.html" aria-current="page">EN</a></nav></div>
-    </div>
-  </header>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Website privacy policy · KoMaStudio</title>
+<link rel="icon" href="../assets/studio/mark.svg?v=c39cc2acb3">
+<link rel="canonical" href="https://kezerio.github.io/site-privacy/en.html">
+<style>
+@font-face{font-family:Manrope;font-display:swap;font-weight:400;src:url(../assets/studio/Manrope400.ttf?v=ed335894f8) format("truetype")}
+@font-face{font-family:Manrope;font-display:swap;font-weight:700;src:url(../assets/studio/Manrope700.ttf?v=ea1f264039) format("truetype")}
+@font-face{font-family:Manrope;font-display:swap;font-weight:800;src:url(../assets/studio/Manrope800.ttf?v=a8291b05b2) format("truetype")}
+*{box-sizing:border-box}
+:root{
+ --paper:#fffdf8;--ink:#131f3c;--blue:#2456e8;--text:#34415d;--line:#dde2ed;
+ font:16px/1.5 Manrope,Arial,sans-serif;color:var(--ink);background:var(--paper);
+ scroll-padding-top:18px;scrollbar-gutter:stable
+}
+body,h1,h2,p,ul{margin:0}
+body{min-width:300px}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{color:inherit;cursor:pointer;touch-action:manipulation;text-decoration:none}
+button{border:none;background:none;padding:0;text-align:inherit;font-weight:800}
+button:disabled{opacity:.63;cursor:progress}
+img{display:block;max-width:100%}
+svg{display:block;flex-shrink:0;width:1.26em;height:1.26em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+[hidden],.phone-only,.icons{display:none!important}
+:focus-visible{outline:3px solid #1341db;outline-offset:4px}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:absolute;background:white;z-index:5;top:10px;left:2%;padding:12px 25px;border-radius:20px}
+.wrap{width:min(91%,1340px);margin-inline:auto}
+header,header nav,.langs,.portfolio,.brand,.pill,.circle,.actions,.tools,h2,#filters,.caption,.links,.links a,footer,.legal,.detail-top,.check{
+ display:flex;align-items:center
+}
+header{height:clamp(86px,7vw,107px);gap:clamp(14px,2vw,34px);position:relative;z-index:2}
+.brand{font-size:clamp(24px,2.1vw,32px);font-weight:800;letter-spacing:-.06em;gap:.32em;line-height:1;white-space:nowrap}
+.brand img{width:1.7em;height:1.67em}
+nav{gap:clamp(21px,2.8vw,48px);font-weight:800;letter-spacing:-.02em;margin:auto}
+.portfolio{gap:5px}
+.portfolio svg{width:1em;height:1em}
+.langs{gap:3px}
+.langs button{min-width:42px;height:42px;text-align:center;border-radius:50%;font-size:14px;color:#54607a}
+.langs button[aria-pressed=true]{background:#e8efff;color:#1243cd}
+.circle,.pill{justify-content:center;gap:.66em;font-weight:800;line-height:1.25;letter-spacing:-.02em}
+.pill{display:inline-flex;min-height:54px;padding:14px 25px;border-radius:40px}
+.circle{width:44px;height:44px;border-radius:50%;background:#eef1f7}
+.dark{color:white;background:var(--ink)}
+.blue{color:white;background:var(--blue)}
+.white{background:white}
+.header-write{min-height:48px;padding:12px 21px;font-size:15px}
+.hero{
+ container-type:inline-size;position:relative;isolation:isolate;border-radius:clamp(24px,3vw,46px);
+ overflow:hidden;background:linear-gradient(112deg,#ddf7ff,#aae6fc 47%,#98e2ff);
+}
+.crew{
+ height:100%;width:81%;position:absolute;inset:0 0 0 auto;z-index:-1;
+ object-fit:cover;object-position:88% 24%;user-select:none;pointer-events:none;
+ mask-image:linear-gradient(90deg,transparent 0%,black 23%)
+}
+.intro{
+ min-height:40cqw;display:flex;flex-direction:column;justify-content:center;
+ padding:3.85cqw 0 4cqw 5.2cqw;align-items:flex-start
+}
+h1{font-size:clamp(56px,6.65cqw,90px);font-weight:800;line-height:1.04;letter-spacing:-.045em;word-spacing:.06em;margin-left:-.04em}
+.accent{position:relative;display:inline-block;color:var(--blue)}
+.accent svg{position:absolute;top:102%;left:0;width:102%;height:.18em;transform:rotate(-1.5deg)}
+.intro p{font-size:clamp(16px,1.51cqw,21px);line-height:1.48;font-weight:700;letter-spacing:-.016em;max-width:35cqw;margin:3.1cqw 0 2.45cqw;color:#243452;text-wrap:balance}
+.actions{gap:1cqw}
+.actions .pill{min-height:clamp(48px,4.52cqw,62px);padding:.9em 1.48em;font-size:clamp(15px,1.36cqw,18px)}
+#games{margin-top:clamp(40px,4.1vw,66px)}
+.tools{justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+h2{font-size:clamp(34px,3.2vw,48px);line-height:1.16;letter-spacing:-.055em;font-weight:800}
+#count{display:inline-grid;place-items:center;min-width:1.8em;height:1.8em;background:#e6eeff;color:#1949d5;font-size:.44em;letter-spacing:-.03em;border-radius:100px;margin:.2em 0 0 .7em}
+#filters{flex-wrap:wrap;gap:8px}
+#filters button{padding:10px 19px;min-height:44px;background:#f0f1f3;border-radius:50px;color:#36415b;font-size:15px;letter-spacing:-.015em}
+#filters button[aria-pressed=true]{color:white;background:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 2vw;list-style:none;padding:0}
+.game{width:100%;border-radius:26px;display:block;text-align:left}
+.cover{display:block;aspect-ratio:1;position:relative;overflow:hidden;background:#ffd49f;border-radius:11%;isolation:isolate}
+.cover img{width:100%;height:auto;object-fit:cover;position:absolute;inset:0}
+.game[data-game$="orbit2048"] img,.game[data-game$="russiancheckers"] img,.game[data-game$="mellstroy.clicker"] img{scale:1.08}
+.caption{justify-content:space-between;padding:15px 3px 0;gap:8px}
+.caption strong{display:block;line-height:1.24;letter-spacing:-.04em;font-size:clamp(18px,1.58vw,24px);font-weight:800}
+.caption small{display:block;color:#546078;margin-top:5px;font-size:clamp(14px,1vw,16px);font-weight:700}
+.caption svg{width:36px;height:36px;border-radius:50%;background:#f0f2f7;padding:8px}
+#about{display:grid;grid-template-columns:1.14fr 1fr;gap:24px;margin-block:clamp(52px,6vw,92px) 50px}
+#about>div{border-radius:32px;background:#e5f4ff;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(28px,3.6vw,56px)}
+#about #contact{background:#ffedc7}
+#about h2{font-size:clamp(30px,2.6vw,42px)}
+#about p,#description{font-size:clamp(16px,1.24vw,18px);font-weight:400;line-height:1.65;color:var(--text);margin:18px 0 24px}
+#about p{flex:1}
+.links{gap:12px 24px;flex-wrap:wrap;color:#1845c3;font-weight:800;letter-spacing:-.02em}
+.links a{gap:6px;min-height:40px}
+.links svg{width:1.1em;height:1.1em}
+footer{padding:0 0 40px;gap:34px;justify-content:space-between}
+footer .brand{font-size:22px}
+.legal{justify-content:flex-end;gap:0 20px;flex-wrap:wrap;font-size:13px;font-weight:700;color:#525d70}
+.legal a{padding:10px 0}
+html:has(dialog[open]){overflow:hidden}
+dialog{
+ width:min(92%,560px);max-width:unset;max-height:90dvh;border:0;border-radius:30px;
+ padding:clamp(24px,3vw,42px);color:var(--ink);background:#fff;box-shadow:0 16px 70px #12204d30;overscroll-behavior:contain
+}
+dialog::backdrop{background:#0d183d80;backdrop-filter:blur(7px)}
+dialog h2{font-size:clamp(26px,2.2vw,34px);padding-right:34px;overflow-wrap:anywhere}
+.close{position:absolute;top:16px;right:16px;z-index:1}
+.detail-top{gap:20px}
+#icon{width:24%;border-radius:23%}
+#meta{font-weight:700;font-size:15px;color:#52617d;margin-top:8px}
+#detail .links{font-size:14px;margin-top:16px;gap:12px 20px}
+#detail .links button{min-height:42px}
+#feedback{width:min(94%,610px)}
+form,.field{display:grid;gap:14px}
+form{margin-top:22px}
+.pair{display:grid;grid-template-columns:1fr 1.25fr;gap:14px}
+.field{gap:6px;min-width:0;font-size:14px;font-weight:800}
+input:not([type=checkbox]),textarea,select{min-width:0;width:100%;font-size:16px;font-weight:400;border-radius:13px;background:#fbfcff;border:1px solid #b5c1d5;padding:11px 12px}
+textarea{resize:vertical;min-height:100px}
+.check{align-items:flex-start;gap:12px;font-size:14px;color:var(--text)}
+.check a{color:#164acb;text-decoration:underline;text-underline-offset:2px}
+.check input{margin:0;width:21px;height:21px;accent-color:var(--blue);flex:none}
+.check label,.check input,label.check{cursor:pointer}
+form small{font-size:13px;color:#52617a}
+form button{margin-top:4px}
+#status{font-size:15px;font-weight:700}
+#status:empty{display:none}
+[data-state=sent]{color:#056041}
+[data-state=failed]{color:#aa213c}
+@media (hover:hover){
+ nav a:hover,.legal a:hover,.brand:hover,.links :is(a,button):hover,.game:hover .caption strong{color:var(--blue)}
+ .pill:hover,.circle:hover{transform:translateY(-2px);box-shadow:0 6px 15px #1f3a761c}
+ .blue:hover{background:#1242ce}
+ .game:hover .cover img{transform:scale(1.05)}
+ .game:hover .caption svg{color:white;background:var(--blue);transform:rotate(-30deg)}
+ #filters button[aria-pressed=false]:hover,.langs button[aria-pressed=false]:hover{background:#e0e9ff;color:#1742c6}
+ #random:hover svg{transform:rotate(-35deg)}
+}
+@media (prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .pill,.circle,.caption svg,#random svg,.brand img{transition:transform .22s,box-shadow .22s,background .22s}
+ .cover img{transition:transform .36s}
+ .brand:hover img{transform:rotate(-10deg)}
+ dialog[open]{animation:enter .2s ease-out}
+ @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:1100px){
+ header{gap:16px}
+ .header-write{padding:12px 16px}
+ nav{gap:20px;font-size:15px}
+ .wrap{width:93%}
+ .intro{padding-left:4cqw;min-height:41cqw}
+ h1{font-size:6.8cqw}
+ .intro p{max-width:36cqw}
+ .actions .pill{padding:.86em 1.12em}
+ .crew{width:80%;object-position:95% 20%}
+ .grid{gap:26px 18px}
+ #filters button{font-size:14px;padding:9px 15px}
+ .caption svg{display:none}
+}
+@media(min-width:781px) and (max-width:940px){
+ nav .phone-only{display:block!important}
+}
+@media(max-width:940px){
+ .header-write{display:none}
+ .intro{min-height:44cqw}
+ .crew{width:80%;height:40cqw;top:auto;bottom:0;mask-image:linear-gradient(90deg,transparent,black 27%),linear-gradient(180deg,transparent,black 9%);mask-composite:intersect}
+ .intro p{max-width:37cqw}
+ .actions .pill{font-size:14px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tools{gap:16px;margin-bottom:20px}
+ #filters{gap:6px}
+ #filters button{padding-inline:13px}
+ #about{gap:16px}
+ footer{display:block}
+ .legal{margin-top:16px;justify-content:flex-start}
+}
+@media(max-width:780px){
+ header{height:76px;gap:12px}
+ header .brand{margin-right:auto}
+ .phone-only{display:flex!important}
+ #menu{display:none;position:absolute;top:calc(100% - 5px);right:0;width:min(320px,100%);background:#fff;padding:12px;box-shadow:0 8px 36px #00144a20;border-radius:22px}
+ #menu.open{display:grid;gap:0}
+ #menu>*{display:flex;align-items:center;min-height:48px;padding-inline:16px}
+ #toggle[aria-expanded=true]{background:var(--ink);color:#fff}
+ #about{grid-template-columns:1fr;margin-bottom:34px}
+ .intro{min-height:45cqw}
+ .intro p{font-size:15px;max-width:37cqw}
+ .actions .pill{padding:10px 13px;font-size:14px;min-height:44px;gap:6px}
+ .crew{width:77%;height:38.5cqw}
+}
+@media(max-width:680px){
+ :root{scrollbar-gutter:auto}
+ .wrap{width:calc(100% - 32px)}
+ header{height:74px;gap:8px}
+ .brand{font-size:22px}
+ .langs{gap:0}
+ .langs button,#toggle{font-size:13px;min-width:38px;width:38px;height:38px}
+ #toggle svg{width:20px;height:20px}
+ .hero{border-radius:28px;background:linear-gradient(130deg,#dff7ff 4%,#abe3ff 76%)}
+ .intro{padding:30px 12px 72cqw;align-items:center;text-align:center;min-height:0}
+ .crew{width:100%;height:69cqw;inset:auto 0 0;object-position:right bottom;mask-image:linear-gradient(180deg,transparent 0%,black 10%);z-index:-1}
+ h1{font-size:clamp(40px,12.9cqw,64px);line-height:1.02}
+ .intro p{margin:21px 0 18px;max-width:min(91%,370px);font-size:clamp(15px,4.22cqw,17px);line-height:1.45;text-wrap:balance}
+ .actions{gap:9px;justify-content:center}
+ .actions .pill{padding:12px 17px;font-size:clamp(14px,4cqw,16px);min-height:46px}
+ #games{margin-top:32px}
+ .tools{gap:14px}
+ #filters button{min-height:40px;padding:9px 14px;font-size:13px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+ .caption{padding:11px 1px 0}
+ .caption strong{font-size:clamp(16px,4.2vw,20px)}
+ .caption small{font-size:13px;margin-top:4px}
+ #about{margin-top:40px}
+ #about>div{padding:25px;border-radius:24px}
+ #about p{margin:12px 0 16px}
+ .links{gap:4px 16px;font-size:15px}
+ .pair{grid-template-columns:1fr}
+ .detail-top{display:block}
+ #icon{margin-bottom:14px;width:86px}
+ #game-title{padding:0}
+ dialog{border-radius:24px}
+ #detail .links{gap:0 14px}
+ .legal{display:grid;justify-items:start;gap:0}
+}
+@media(max-width:495px){
+ #filters{width:100%;display:grid;grid-template-columns:repeat(6,1fr)}
+ #filters button{grid-column:span 2;text-align:center;padding:9px 4px}
+ #filters button:nth-last-child(-n+2){grid-column:span 3}
+}
+@media(max-width:385px){
+ .wrap{width:calc(100% - 24px)}
+ .brand{font-size:19px}
+ header{gap:5px}
+ .langs button,#toggle{min-width:35px;width:35px}
+ .actions .pill{padding:11px 12px;gap:6px}
+ .intro{padding-inline:6px}
+ .intro p{font-size:14px}
+ .check{font-size:13px}
+ .caption small{font-size:12px}
+ .grid{column-gap:11px}
+}
 
-  <main id="legal-content">
-    <section class="shell legal-hero">
-      <p class="legal-code">LEGAL / 01</p>
-      <h1>Site<br><i>privacy.</i></h1>
-      <p class="legal-date"><span>kezerio.github.io</span><span>Updated: September 5, 2026</span></p>
-    </section>
+#reader{
+  --pad:clamp(24px,4vw,54px);
+  width:min(94%,820px);padding:0;overflow:hidden;background:var(--paper);
+  height:min(90dvh,1020px);max-height:100dvh
+}
+#reader[open]{display:flex;flex-direction:column}
+.paper-bar,.paper-tail,#paper-back{display:flex;align-items:center}
+.paper-bar{
+  padding:12px 22px 12px var(--pad);gap:22px;border-bottom:1px solid var(--line);background:white
+}
+#paper-back{gap:9px;min-height:44px;margin-right:auto;font-size:16px}
+#paper-back:hover{color:var(--blue)}
+#paper-back svg,#paper-top svg{transform:rotate(180deg)}
+#reader .close{position:static}
+#paper-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;scrollbar-color:#b4c8ee transparent}
+#paper-scroll:focus-visible{outline-offset:-3px}
+.paper-heading{
+  padding:32px var(--pad);background:linear-gradient(112deg,#ddf7ff,#c2eaff);
+  color:var(--ink)
+}
+.paper-heading .brand{font-size:21px;letter-spacing:-.05em}
+#paper-title{
+  display:block;font-size:clamp(26px,3vw,40px);padding:0;letter-spacing:-.035em;
+  line-height:1.13;text-wrap:balance;margin:18px 0 0
+}
+#paper-date{font-size:14px;color:#234679;margin-top:12px;font-weight:700}
+#paper-contents{padding:0 var(--pad);background:#eff7ff;color:#113eae}
+#paper-contents summary{padding:14px 0;font-weight:800;cursor:pointer}
+#paper-contents ol{margin:0;padding:0 0 16px 1.65rem}
+#paper-contents button{font-weight:700;min-height:42px;width:100%;padding-block:6px}
+#paper-contents button:hover{text-decoration:underline}
+#reader article h2{scroll-margin-top:16px}
+#related{padding:0 var(--pad) 16px;font-size:15px}
+#reader article{padding:32px var(--pad) 16px;font-size:16px;line-height:1.72;color:#263554}
+#reader article h2{
+  display:block;font-size:1.31em;letter-spacing:-.025em;line-height:1.32;margin:1.55em 0 .58em;
+  padding:0;color:var(--ink)
+}
+#reader article p,#reader article ul{margin:.8em 0}
+#reader article>:first-child{margin-top:0}
+#reader article ul{padding-left:1.28em}
+#reader li{margin:.5em 0}
+#reader li::marker{color:var(--blue)}
+#reader article a{color:#174ac7;text-decoration:underline;text-underline-offset:3px}
+#reader article a:hover{color:#0e288b}
+#reader .legal-notice,#reader .meta{font-weight:700}
+#reader .meta{font-size:.92em;color:#475671}
+.paper-tail{margin:0 var(--pad);padding:24px 0 32px;border-top:1px solid var(--line);justify-content:space-between;gap:14px}
+#paper-top{flex-shrink:0}
+@media(max-width:680px){
+  #reader{--pad:21px;width:100%;height:100dvh;border-radius:0;margin:0}
+  .paper-bar{padding:calc(10px + env(safe-area-inset-top)) 14px 10px var(--pad);gap:10px}
+  .paper-heading{padding-block:22px}
+  .paper-heading .brand{font-size:19px}
+  #reader article{padding-top:22px;font-size:15px}
+  #reader article h2{font-size:19px}
+  #paper-return{padding:12px 16px;min-height:48px;font-size:15px}
+  .paper-tail{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+}
 
-    <div class="shell legal-layout">
-      <aside class="legal-index" aria-label="Contents">
-        <p>Contents / 11</p>
-        <nav data-legal-index><a href="#section-1">Operator</a><a href="#section-2">Data</a><a href="#section-3">Purpose</a><a href="#section-4">Submission</a><a href="#section-5">Retention</a><a href="#section-6">Cookies</a><a href="#section-7">Services</a><a href="#section-8">Rights</a><a href="#section-9">Security</a><a href="#section-10">Children</a><a href="#section-11">Changes</a></nav>
-      </aside>
-
-      <article class="legal-content">
-        <p class="legal-notice">This policy applies only to the KoMa Studio website. A <a href="../russian-checkers-privacy/">separate application policy</a> applies to Russian Checkers.</p>
-
-        <section class="legal-section" id="section-1"><span class="legal-number">01</span><div><h2>Operator and contact</h2><p>The personal data operator and website administrator is the website owner operating under the name KoMa Studio in the Russian Federation. For questions about processing, correction, deletion, or withdrawal of consent, write to <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>.</p></div></section>
-
-        <section class="legal-section" id="section-2"><span class="legal-number">02</span><div><h2>Data being processed</h2><ul><li>when you use the feedback form: the name, email address, and message you provide;</li><li>consent status, age confirmation, page language, submission date and time, and page address;</li><li>technical data: GitHub Pages and FormSubmit may receive an IP address, request date and time, browser and device type, and HTTP headers needed to deliver and secure the website and form;</li><li>when images load from RuStore, that service may receive technical network request data.</li></ul><p>The website does not request a phone number, passport, payment or medical data, precise location, contacts, photographs, camera access, or microphone access.</p></div></section>
-
-        <section class="legal-section" id="section-3"><span class="legal-number">03</span><div><h2>Purpose and basis</h2><p>Form data is used only to receive the message, prepare a reply, resolve reported issues, and improve products. The basis is the user's separate and voluntary consent. Refusing to provide data does not limit access to the website, but it prevents a reply through the form.</p></div></section>
-
-        <section class="legal-section" id="section-4"><span class="legal-number">04</span><div><h2>How the form is submitted</h2><p>After you press Send, the entered data is transferred through an encrypted HTTPS connection to FormSubmit for delivery to the operator's email inbox. FormSubmit and the email provider may process data on infrastructure outside the Russian Federation under their own rules. Do not send sensitive information through the form.</p></div></section>
-
-        <section class="legal-section" id="section-5"><span class="legal-number">05</span><div><h2>Retention and deletion</h2><p>The operator keeps a message only as long as needed to reply and resolve the matter, but no longer than one year unless a longer period is required by law. Data is deleted after the purpose is fulfilled. Technical retention periods used by delivery and hosting services are governed by their own policies.</p></div></section>
-
-        <section class="legal-section" id="section-6"><span class="legal-number">06</span><div><h2>Cookies and analytics</h2><p>The website code does not set cookies or use localStorage, advertising pixels, or web analytics. This is why the website does not show a formal consent banner for optional cookies. GitHub Pages and external services may use strictly necessary technical mechanisms and security logs under their own rules. If analytics or advertising cookies are added, this policy will be updated and visitors will receive a choice before those cookies are set.</p></div></section>
-
-        <section class="legal-section" id="section-7"><span class="legal-number">07</span><div><h2>Recipients and external services</h2><ul><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Pages / GitHub, Inc.</a>: website hosting and security logs;</li><li><a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a>: technical delivery of feedback and processing of request IP addresses and HTTP headers;</li><li>the email provider: message delivery and storage;</li><li><a href="https://www.rustore.ru/" target="_blank" rel="noopener noreferrer">RuStore</a>: game images and links to game pages.</li></ul></div></section>
-
-        <section class="legal-section" id="section-8"><span class="legal-number">08</span><div><h2>Your rights</h2><p>You may request information about processing, ask for correction, blocking, or deletion of data, and withdraw consent. Send the request from the email address used in the original message to <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>. Withdrawal does not affect processing that was lawful before it was received.</p></div></section>
-
-        <section class="legal-section" id="section-9"><span class="legal-number">09</span><div><h2>Data security</h2><p>The website uses HTTPS, data minimisation, field length limits, required consent checks, and automated submission protection. Only the operator should have access to received messages.</p></div></section>
-
-        <section class="legal-section" id="section-10"><span class="legal-number">10</span><div><h2>Children</h2><p>The form is intended for adults. A message on behalf of a minor must be sent by their legal representative. Viewing public pages does not require a name or email address.</p></div></section>
-
-        <section class="legal-section" id="section-11"><span class="legal-number">11</span><div><h2>Policy changes</h2><p>This policy is updated when website functions, processed data, or connected services change. The current version is always available at this page address.</p></div></section>
-      </article>
-    </div>
-  </main>
-
-  <footer class="legal-footer"><div class="shell"><span>© 2026 KoMa Studio</span><a href="../?lang=en">Homepage ↑</a></div></footer>
-  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top"><span aria-hidden="true">↑</span></button>
-</body>
-</html>
+#reader{margin:24px auto;height:auto;max-height:none;overflow:visible}
+#paper-title{font-weight:800;letter-spacing:-.04em}
+.paper-bar .brand{margin-right:auto;font-size:21px}
+.paper-bar a[aria-current]{color:#1844c4;text-decoration:underline}
+.paper-bar a[lang]{padding:10px;font-weight:800}
+#reader .paper-bar{gap:4px;padding-right:10px}
+</style></head>
+<body><main id="reader">
+<header class="paper-bar"><a class="brand" href="../?lang=en"><img src="../assets/studio/mark.svg?v=c39cc2acb3" alt="">KoMaStudio</a>
+<a href="./" lang="ru" >RU</a>
+<a href="en.html" lang="en" aria-current="page">EN</a></header>
+<div class="paper-heading"><h1 id="paper-title">Website privacy policy</h1><p id="paper-date">September 5, 2026</p></div>
+<article><p class="legal-notice">This policy applies only to the KoMaStudio website. A <a href="../?lang=en#russian-checkers-privacy">separate application policy</a> applies to Russian Checkers.</p>
+<h2>1. Operator and contact</h2>
+<p>The personal data operator and website administrator is the website owner operating under the name KoMaStudio in the Russian Federation. For questions about processing, correction, deletion, or withdrawal of consent, write to <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>.</p>
+<h2>2. Data being processed</h2>
+<ul><li>when you use the feedback form: the name, email address, and message you provide;</li><li>consent status, age confirmation, page language, submission date and time, and page address;</li><li>technical data: GitHub Pages and FormSubmit may receive an IP address, request date and time, browser and device type, and HTTP headers needed to deliver and secure the website and form;</li><li>when images load from RuStore, that service may receive technical network request data.</li></ul>
+<p>The website does not request a phone number, passport, payment or medical data, precise location, contacts, photographs, camera access, or microphone access.</p>
+<h2>3. Purpose and basis</h2>
+<p>Form data is used only to receive the message, prepare a reply, resolve reported issues, and improve products. The basis is the user's separate and voluntary consent. Refusing to provide data does not limit access to the website, but it prevents a reply through the form.</p>
+<h2>4. How the form is submitted</h2>
+<p>After you press Send, the entered data is transferred through an encrypted HTTPS connection to FormSubmit for delivery to the operator's email inbox. FormSubmit and the email provider may process data on infrastructure outside the Russian Federation under their own rules. Do not send sensitive information through the form.</p>
+<h2>5. Retention and deletion</h2>
+<p>The operator keeps a message only as long as needed to reply and resolve the matter, but no longer than one year unless a longer period is required by law. Data is deleted after the purpose is fulfilled. Technical retention periods used by delivery and hosting services are governed by their own policies.</p>
+<h2>6. Cookies and analytics</h2>
+<p>The website code does not set cookies or use localStorage, advertising pixels, or web analytics. This is why the website does not show a formal consent banner for optional cookies. GitHub Pages and external services may use strictly necessary technical mechanisms and security logs under their own rules. If analytics or advertising cookies are added, this policy will be updated and visitors will receive a choice before those cookies are set.</p>
+<h2>7. Recipients and external services</h2>
+<ul><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub Pages / GitHub, Inc.</a>: website hosting and security logs;</li><li><a href="https://formsubmit.co/privacy.pdf" rel="noopener noreferrer" target="_blank">FormSubmit</a>: technical delivery of feedback and processing of request IP addresses and HTTP headers;</li><li>the email provider: message delivery and storage;</li><li><a href="https://www.rustore.ru/" rel="noopener noreferrer" target="_blank">RuStore</a>: game images and links to game pages.</li></ul>
+<h2>8. Your rights</h2>
+<p>You may request information about processing, ask for correction, blocking, or deletion of data, and withdraw consent. Send the request from the email address used in the original message to <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>. Withdrawal does not affect processing that was lawful before it was received.</p>
+<h2>9. Data security</h2>
+<p>The website uses HTTPS, data minimisation, field length limits, required consent checks, and automated submission protection. Only the operator should have access to received messages.</p>
+<h2>10. Children</h2>
+<p>The form is intended for adults. A message on behalf of a minor must be sent by their legal representative. Viewing public pages does not require a name or email address.</p>
+<h2>11. Policy changes</h2>
+<p>This policy is updated when website functions, processed data, or connected services change. The current version is always available at this page address.</p>
+</article>
+<div class="paper-tail"><a class="pill blue" href="../?lang=en#games">All games</a></div>
+</main></body></html>

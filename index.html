@@ -3,208 +3,1134 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f0e7">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Три игры КоМа Студии для Android: Русские шашки, Мелстрой Кликер и Мем Кликер: кубический арсенал. Доступны в RuStore.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="КоМа Студия | Игры для Android">
-  <meta property="og:description" content="Стратегия, быстрый кликер и кубический арсенал. Три игры КоМа Студии для Android в RuStore.">
-  <meta property="og:image" content="https://kezerio.github.io/og.png">
-  <meta property="og:url" content="https://kezerio.github.io/">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="КоМа Студия | Игры для Android">
-  <meta name="twitter:description" content="Русские шашки, Мелстрой Кликер и Мем Кликер: кубический арсенал для Android.">
-  <meta name="twitter:image" content="https://kezerio.github.io/og.png">
-  <title>КоМа Студия | Игры для Android</title>
-  <link rel="stylesheet" href="assets/koma.css?v=20261016-three-games">
-  <script src="assets/koma.js?v=20261016-three-games" defer></script>
-  <script src="assets/back-button.js?v=20260905-marquee-history" defer></script>
+  <meta name="theme-color" content="#fffdf8">
+  <title>KoMaStudio — Игры для Android</title>
+  <meta name="description" content="KoMaStudio — игровая студия Константина Васильева и Максима Омельченко. Выбери игру для Android и скачай её в RuStore.">
+  <link rel="icon" href="assets/studio/mark.svg?v=c39cc2acb3">
+  <style>@font-face{font-family:Manrope;font-weight:400;src:url(assets/studio/Manrope400.ttf?v=ed335894f8) format("truetype");font-display:swap}@font-face{font-family:Manrope;font-weight:700;src:url(assets/studio/Manrope700.ttf?v=ea1f264039) format("truetype");font-display:swap}@font-face{font-family:Manrope;font-weight:800;src:url(assets/studio/Manrope800.ttf?v=a8291b05b2) format("truetype");font-display:swap}*{box-sizing:border-box}
+:root{
+ --paper:#fffdf8;--ink:#131f3c;--blue:#2456e8;--text:#34415d;--line:#dde2ed;
+ font:16px/1.5 Manrope,Arial,sans-serif;color:var(--ink);background:var(--paper);
+ scroll-padding-top:18px;scrollbar-gutter:stable
+}
+body,h1,h2,p,ul{margin:0}
+body{min-width:300px}
+button,input,textarea,select{font:inherit;color:inherit}
+button,a{color:inherit;cursor:pointer;touch-action:manipulation;text-decoration:none}
+button{border:none;background:none;padding:0;text-align:inherit;font-weight:800}
+button:disabled{opacity:.63;cursor:progress}
+img{display:block;max-width:100%}
+svg{display:block;flex-shrink:0;width:1.26em;height:1.26em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+[hidden],.phone-only,.icons{display:none!important}
+:focus-visible{outline:3px solid #1341db;outline-offset:4px}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:absolute;background:white;z-index:5;top:10px;left:2%;padding:12px 25px;border-radius:20px}
+.wrap{width:min(91%,1340px);margin-inline:auto}
+header,header nav,.langs,.portfolio,.brand,.pill,.circle,.actions,.tools,h2,#filters,.caption,.links,.links a,footer,.legal,.detail-top,.check{
+ display:flex;align-items:center
+}
+header{height:clamp(86px,7vw,107px);gap:clamp(14px,2vw,34px);position:relative;z-index:2}
+.brand{font-size:clamp(24px,2.1vw,32px);font-weight:800;letter-spacing:-.06em;gap:.32em;line-height:1;white-space:nowrap}
+.brand img{width:1.7em;height:1.67em}
+nav{gap:clamp(21px,2.8vw,48px);font-weight:800;letter-spacing:-.02em;margin:auto}
+.portfolio{gap:5px}
+.portfolio svg{width:1em;height:1em}
+.langs{gap:3px}
+.langs button{min-width:42px;height:42px;text-align:center;border-radius:50%;font-size:14px;color:#54607a}
+.langs button[aria-pressed=true]{background:#e8efff;color:#1243cd}
+.circle,.pill{justify-content:center;gap:.66em;font-weight:800;line-height:1.25;letter-spacing:-.02em}
+.pill{display:inline-flex;min-height:54px;padding:14px 25px;border-radius:40px}
+.circle{width:44px;height:44px;border-radius:50%;background:#eef1f7}
+.dark{color:white;background:var(--ink)}
+.blue{color:white;background:var(--blue)}
+.white{background:white}
+.header-write{min-height:48px;padding:12px 21px;font-size:15px}
+.hero{
+ container-type:inline-size;position:relative;isolation:isolate;border-radius:clamp(24px,3vw,46px);
+ overflow:hidden;background:linear-gradient(112deg,#ddf7ff,#aae6fc 47%,#98e2ff);
+}
+.crew{
+ height:100%;width:81%;position:absolute;inset:0 0 0 auto;z-index:-1;
+ object-fit:cover;object-position:88% 24%;user-select:none;pointer-events:none;
+ mask-image:linear-gradient(90deg,transparent 0%,black 23%)
+}
+.intro{
+ min-height:40cqw;display:flex;flex-direction:column;justify-content:center;
+ padding:3.85cqw 0 4cqw 5.2cqw;align-items:flex-start
+}
+h1{font-size:clamp(56px,6.65cqw,90px);font-weight:800;line-height:1.04;letter-spacing:-.045em;word-spacing:.06em;margin-left:-.04em}
+.accent{position:relative;display:inline-block;color:var(--blue)}
+.accent svg{position:absolute;top:102%;left:0;width:102%;height:.18em;transform:rotate(-1.5deg)}
+.intro p{font-size:clamp(16px,1.51cqw,21px);line-height:1.48;font-weight:700;letter-spacing:-.016em;max-width:35cqw;margin:3.1cqw 0 2.45cqw;color:#243452;text-wrap:balance}
+.actions{gap:1cqw}
+.actions .pill{min-height:clamp(48px,4.52cqw,62px);padding:.9em 1.48em;font-size:clamp(15px,1.36cqw,18px)}
+#games{margin-top:clamp(40px,4.1vw,66px)}
+.tools{justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+h2{font-size:clamp(34px,3.2vw,48px);line-height:1.16;letter-spacing:-.055em;font-weight:800}
+#count{display:inline-grid;place-items:center;min-width:1.8em;height:1.8em;background:#e6eeff;color:#1949d5;font-size:.44em;letter-spacing:-.03em;border-radius:100px;margin:.2em 0 0 .7em}
+#filters{flex-wrap:wrap;gap:8px}
+#filters button{padding:10px 19px;min-height:44px;background:#f0f1f3;border-radius:50px;color:#36415b;font-size:15px;letter-spacing:-.015em}
+#filters button[aria-pressed=true]{color:white;background:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 2vw;list-style:none;padding:0}
+.game{width:100%;border-radius:26px;display:block;text-align:left}
+.cover{display:block;aspect-ratio:1;position:relative;overflow:hidden;background:#ffd49f;border-radius:11%;isolation:isolate}
+.cover img{width:100%;height:auto;object-fit:cover;position:absolute;inset:0}
+.game[data-game$="orbit2048"] img,.game[data-game$="russiancheckers"] img,.game[data-game$="mellstroy.clicker"] img{scale:1.08}
+.caption{justify-content:space-between;padding:15px 3px 0;gap:8px}
+.caption strong{display:block;line-height:1.24;letter-spacing:-.04em;font-size:clamp(18px,1.58vw,24px);font-weight:800}
+.caption small{display:block;color:#546078;margin-top:5px;font-size:clamp(14px,1vw,16px);font-weight:700}
+.caption svg{width:36px;height:36px;border-radius:50%;background:#f0f2f7;padding:8px}
+#about{display:grid;grid-template-columns:1.14fr 1fr;gap:24px;margin-block:clamp(52px,6vw,92px) 50px}
+#about>div{border-radius:32px;background:#e5f4ff;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(28px,3.6vw,56px)}
+#about #contact{background:#ffedc7}
+#about h2{font-size:clamp(30px,2.6vw,42px)}
+#about p,#description{font-size:clamp(16px,1.24vw,18px);font-weight:400;line-height:1.65;color:var(--text);margin:18px 0 24px}
+#about p{flex:1}
+.links{gap:12px 24px;flex-wrap:wrap;color:#1845c3;font-weight:800;letter-spacing:-.02em}
+.links a{gap:6px;min-height:40px}
+.links svg{width:1.1em;height:1.1em}
+footer{padding:0 0 40px;gap:34px;justify-content:space-between}
+footer .brand{font-size:22px}
+.legal{justify-content:flex-end;gap:0 20px;flex-wrap:wrap;font-size:13px;font-weight:700;color:#525d70}
+.legal a{padding:10px 0}
+html:has(dialog[open]){overflow:hidden}
+dialog{
+ width:min(92%,560px);max-width:unset;max-height:90dvh;border:0;border-radius:30px;
+ padding:clamp(24px,3vw,42px);color:var(--ink);background:#fff;box-shadow:0 16px 70px #12204d30;overscroll-behavior:contain
+}
+dialog::backdrop{background:#0d183d80;backdrop-filter:blur(7px)}
+dialog h2{font-size:clamp(26px,2.2vw,34px);padding-right:34px;overflow-wrap:anywhere}
+.close{position:absolute;top:16px;right:16px;z-index:1}
+.detail-top{gap:20px}
+#icon{width:24%;border-radius:23%}
+#meta{font-weight:700;font-size:15px;color:#52617d;margin-top:8px}
+#detail .links{font-size:14px;margin-top:16px;gap:12px 20px}
+#detail .links button{min-height:42px}
+#feedback{width:min(94%,610px)}
+form,.field{display:grid;gap:14px}
+form{margin-top:22px}
+.pair{display:grid;grid-template-columns:1fr 1.25fr;gap:14px}
+.field{gap:6px;min-width:0;font-size:14px;font-weight:800}
+input:not([type=checkbox]),textarea,select{min-width:0;width:100%;font-size:16px;font-weight:400;border-radius:13px;background:#fbfcff;border:1px solid #b5c1d5;padding:11px 12px}
+textarea{resize:vertical;min-height:100px}
+.check{align-items:flex-start;gap:12px;font-size:14px;color:var(--text)}
+.check a{color:#164acb;text-decoration:underline;text-underline-offset:2px}
+.check input{margin:0;width:21px;height:21px;accent-color:var(--blue);flex:none}
+.check label,.check input,label.check{cursor:pointer}
+form small{font-size:13px;color:#52617a}
+form button{margin-top:4px}
+#status{font-size:15px;font-weight:700}
+#status:empty{display:none}
+[data-state=sent]{color:#056041}
+[data-state=failed]{color:#aa213c}
+@media (hover:hover){
+ nav a:hover,.legal a:hover,.brand:hover,.links :is(a,button):hover,.game:hover .caption strong{color:var(--blue)}
+ .pill:hover,.circle:hover{transform:translateY(-2px);box-shadow:0 6px 15px #1f3a761c}
+ .blue:hover{background:#1242ce}
+ .game:hover .cover img{transform:scale(1.05)}
+ .game:hover .caption svg{color:white;background:var(--blue);transform:rotate(-30deg)}
+ #filters button[aria-pressed=false]:hover,.langs button[aria-pressed=false]:hover{background:#e0e9ff;color:#1742c6}
+ #random:hover svg{transform:rotate(-35deg)}
+}
+@media (prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ .pill,.circle,.caption svg,#random svg,.brand img{transition:transform .22s,box-shadow .22s,background .22s}
+ .cover img{transition:transform .36s}
+ .brand:hover img{transform:rotate(-10deg)}
+ dialog[open]{animation:enter .2s ease-out}
+ @keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:1100px){
+ header{gap:16px}
+ .header-write{padding:12px 16px}
+ nav{gap:20px;font-size:15px}
+ .wrap{width:93%}
+ .intro{padding-left:4cqw;min-height:41cqw}
+ h1{font-size:6.8cqw}
+ .intro p{max-width:36cqw}
+ .actions .pill{padding:.86em 1.12em}
+ .crew{width:80%;object-position:95% 20%}
+ .grid{gap:26px 18px}
+ #filters button{font-size:14px;padding:9px 15px}
+ .caption svg{display:none}
+}
+@media(min-width:781px) and (max-width:940px){
+ nav .phone-only{display:block!important}
+}
+@media(max-width:940px){
+ .header-write{display:none}
+ .intro{min-height:44cqw}
+ .crew{width:80%;height:40cqw;top:auto;bottom:0;mask-image:linear-gradient(90deg,transparent,black 27%),linear-gradient(180deg,transparent,black 9%);mask-composite:intersect}
+ .intro p{max-width:37cqw}
+ .actions .pill{font-size:14px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tools{gap:16px;margin-bottom:20px}
+ #filters{gap:6px}
+ #filters button{padding-inline:13px}
+ #about{gap:16px}
+ footer{display:block}
+ .legal{margin-top:16px;justify-content:flex-start}
+}
+@media(max-width:780px){
+ header{height:76px;gap:12px}
+ header .brand{margin-right:auto}
+ .phone-only{display:flex!important}
+ #menu{display:none;position:absolute;top:calc(100% - 5px);right:0;width:min(320px,100%);background:#fff;padding:12px;box-shadow:0 8px 36px #00144a20;border-radius:22px}
+ #menu.open{display:grid;gap:0}
+ #menu>*{display:flex;align-items:center;min-height:48px;padding-inline:16px}
+ #toggle[aria-expanded=true]{background:var(--ink);color:#fff}
+ #about{grid-template-columns:1fr;margin-bottom:34px}
+ .intro{min-height:45cqw}
+ .intro p{font-size:15px;max-width:37cqw}
+ .actions .pill{padding:10px 13px;font-size:14px;min-height:44px;gap:6px}
+ .crew{width:77%;height:38.5cqw}
+}
+@media(max-width:680px){
+ :root{scrollbar-gutter:auto}
+ .wrap{width:calc(100% - 32px)}
+ header{height:74px;gap:8px}
+ .brand{font-size:22px}
+ .langs{gap:0}
+ .langs button,#toggle{font-size:13px;min-width:38px;width:38px;height:38px}
+ #toggle svg{width:20px;height:20px}
+ .hero{border-radius:28px;background:linear-gradient(130deg,#dff7ff 4%,#abe3ff 76%)}
+ .intro{padding:30px 12px 72cqw;align-items:center;text-align:center;min-height:0}
+ .crew{width:100%;height:69cqw;inset:auto 0 0;object-position:right bottom;mask-image:linear-gradient(180deg,transparent 0%,black 10%);z-index:-1}
+ h1{font-size:clamp(40px,12.9cqw,64px);line-height:1.02}
+ .intro p{margin:21px 0 18px;max-width:min(91%,370px);font-size:clamp(15px,4.22cqw,17px);line-height:1.45;text-wrap:balance}
+ .actions{gap:9px;justify-content:center}
+ .actions .pill{padding:12px 17px;font-size:clamp(14px,4cqw,16px);min-height:46px}
+ #games{margin-top:32px}
+ .tools{gap:14px}
+ #filters button{min-height:40px;padding:9px 14px;font-size:13px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+ .caption{padding:11px 1px 0}
+ .caption strong{font-size:clamp(16px,4.2vw,20px)}
+ .caption small{font-size:13px;margin-top:4px}
+ #about{margin-top:40px}
+ #about>div{padding:25px;border-radius:24px}
+ #about p{margin:12px 0 16px}
+ .links{gap:4px 16px;font-size:15px}
+ .pair{grid-template-columns:1fr}
+ .detail-top{display:block}
+ #icon{margin-bottom:14px;width:86px}
+ #game-title{padding:0}
+ dialog{border-radius:24px}
+ #detail .links{gap:0 14px}
+ .legal{display:grid;justify-items:start;gap:0}
+}
+@media(max-width:495px){
+ #filters{width:100%;display:grid;grid-template-columns:repeat(6,1fr)}
+ #filters button{grid-column:span 2;text-align:center;padding:9px 4px}
+ #filters button:nth-last-child(-n+2){grid-column:span 3}
+}
+@media(max-width:385px){
+ .wrap{width:calc(100% - 24px)}
+ .brand{font-size:19px}
+ header{gap:5px}
+ .langs button,#toggle{min-width:35px;width:35px}
+ .actions .pill{padding:11px 12px;gap:6px}
+ .intro{padding-inline:6px}
+ .intro p{font-size:14px}
+ .check{font-size:13px}
+ .caption small{font-size:12px}
+ .grid{column-gap:11px}
+}
+
+#reader{
+  --pad:clamp(24px,4vw,54px);
+  width:min(94%,820px);padding:0;overflow:hidden;background:var(--paper);
+  height:min(90dvh,1020px);max-height:100dvh
+}
+#reader[open]{display:flex;flex-direction:column}
+.paper-bar,.paper-tail,#paper-back{display:flex;align-items:center}
+.paper-bar{
+  padding:12px 22px 12px var(--pad);gap:22px;border-bottom:1px solid var(--line);background:white
+}
+#paper-back{gap:9px;min-height:44px;margin-right:auto;font-size:16px}
+#paper-back:hover{color:var(--blue)}
+#paper-back svg,#paper-top svg{transform:rotate(180deg)}
+#reader .close{position:static}
+#paper-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;scrollbar-color:#b4c8ee transparent}
+#paper-scroll:focus-visible{outline-offset:-3px}
+.paper-heading{
+  padding:32px var(--pad);background:linear-gradient(112deg,#ddf7ff,#c2eaff);
+  color:var(--ink)
+}
+.paper-heading .brand{font-size:21px;letter-spacing:-.05em}
+#paper-title{
+  display:block;font-size:clamp(26px,3vw,40px);padding:0;letter-spacing:-.035em;
+  line-height:1.13;text-wrap:balance;margin:18px 0 0
+}
+#paper-date{font-size:14px;color:#234679;margin-top:12px;font-weight:700}
+#paper-contents{padding:0 var(--pad);background:#eff7ff;color:#113eae}
+#paper-contents summary{padding:14px 0;font-weight:800;cursor:pointer}
+#paper-contents ol{margin:0;padding:0 0 16px 1.65rem}
+#paper-contents button{font-weight:700;min-height:42px;width:100%;padding-block:6px}
+#paper-contents button:hover{text-decoration:underline}
+#reader article h2{scroll-margin-top:16px}
+#related{padding:0 var(--pad) 16px;font-size:15px}
+#reader article{padding:32px var(--pad) 16px;font-size:16px;line-height:1.72;color:#263554}
+#reader article h2{
+  display:block;font-size:1.31em;letter-spacing:-.025em;line-height:1.32;margin:1.55em 0 .58em;
+  padding:0;color:var(--ink)
+}
+#reader article p,#reader article ul{margin:.8em 0}
+#reader article>:first-child{margin-top:0}
+#reader article ul{padding-left:1.28em}
+#reader li{margin:.5em 0}
+#reader li::marker{color:var(--blue)}
+#reader article a{color:#174ac7;text-decoration:underline;text-underline-offset:3px}
+#reader article a:hover{color:#0e288b}
+#reader .legal-notice,#reader .meta{font-weight:700}
+#reader .meta{font-size:.92em;color:#475671}
+.paper-tail{margin:0 var(--pad);padding:24px 0 32px;border-top:1px solid var(--line);justify-content:space-between;gap:14px}
+#paper-top{flex-shrink:0}
+@media(max-width:680px){
+  #reader{--pad:21px;width:100%;height:100dvh;border-radius:0;margin:0}
+  .paper-bar{padding:calc(10px + env(safe-area-inset-top)) 14px 10px var(--pad);gap:10px}
+  .paper-heading{padding-block:22px}
+  .paper-heading .brand{font-size:19px}
+  #reader article{padding-top:22px;font-size:15px}
+  #reader article h2{font-size:19px}
+  #paper-return{padding:12px 16px;min-height:48px;font-size:15px}
+  .paper-tail{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+}
+</style>
+  <!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting - - in part or in whole - - any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ -->
+<link rel="canonical" href="https://kezerio.github.io/">
+<meta property="og:url" content="https://kezerio.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KoMaStudio — Игры для Android">
+<meta property="og:description" content="Восемь игр для Android от Константина Васильева и Максима Омельченко. Выберите игру и откройте её в RuStore.">
+<meta property="og:image" content="https://kezerio.github.io/assets/studio/crew.webp?v=127ab37259">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer">
 </head>
-<body>
-  <a class="skip-link" href="#content" data-i18n="skip">К содержанию</a>
-
-  <header class="site-header">
-    <div class="shell nav">
-      <a class="brand" href="#top" data-brand aria-label="Запустить игровой импульс и вернуться наверх" data-i18n-aria="brandLabel">
-        <span class="brand-mark" aria-hidden="true">K:\</span>
-        <span class="brand-copy"><strong>KOMA / PLAYLAB</strong><small>ANDROID GAME STUDIO</small></span>
-      </a>
-      <nav class="nav-links" aria-label="Основная навигация" data-i18n-aria="navLabel">
-        <a href="#games" data-i18n="navGames">Игры</a>
-        <a href="#contact" data-i18n="navContact">Обратная связь</a>
-        <a href="https://kezerio.github.io/kezerio-qa-portfolio/" data-portfolio-link data-i18n="navPortfolio">Портфолио</a>
-      </nav>
-      <div class="language-switch" role="group" aria-label="Выбор языка" data-i18n-aria="languageLabel">
-        <button class="is-active" type="button" data-language="ru" aria-pressed="true">RU</button>
-        <button type="button" data-language="en" aria-pressed="false">EN</button>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M21.5 11.6c0 5.3-4.1 9.1-9.5 9.1a12 12 0 0 1-4.6-.9L2.5 21l1.2-4.5a9.5 9.5 0 1 1 17.8-4.9Z"/><path d="M7.5 10h9m-9 4h6"/></symbol>
+  <symbol id="dice" viewBox="0 0 24 24"><g transform="rotate(15 12 12)"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path stroke-width="2.9" d="M8.2 8h.1m7.4 8h.1M8.2 16h.1m7.4-8h.1M12 12h.1"/></g></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+</svg>
+<a class="skip" href="#games" data-en="Skip to games">К играм</a>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="assets/studio/mark.svg?v=c39cc2acb3" alt="">KoMaStudio</a>
+  <nav id="menu" aria-label="Меню" data-label="Menu">
+    <a href="#games" data-en="Games">Игры</a>
+    <a href="#about" data-en="About">О студии</a>
+    <a class="portfolio" href="https://kezerio.github.io/kezerio-qa-portfolio/"><span data-en="Portfolio">Портфолио</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button class="phone-only" data-write data-en="Contact us">Написать нам</button>
+  </nav>
+  <div class="langs" role="group" aria-label="Язык" data-label="Language">
+    <button type="button" lang="ru" data-lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
+    <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+  </div>
+  <button class="pill dark header-write" data-write><svg aria-hidden="true"><use href="#chat"/></svg><span data-en="Contact us">Написать нам</span></button>
+  <button class="circle phone-only" id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Меню" data-label="Menu">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
+  </button>
+</header>
+<main class="wrap">
+  <section class="hero" aria-labelledby="headline">
+    <img class="crew" src="assets/studio/crew.webp?v=127ab37259" alt="" fetchpriority="high" draggable="false">
+    <div class="intro">
+      <h1 id="headline"><span data-en="Games for">Игры для</span><br><span class="accent">Android<svg aria-hidden="true" viewBox="0 0 274 23" preserveAspectRatio="none"><path fill="#ffb01f" stroke="none" d="M3 14Q115-9 253 6Q277 10 272 14Q271 17 251 15Q153 9 10 22Q-3 23 3 14Z"/></svg></span></h1>
+      <p data-en="Go fishing with a cat, build a mouse kingdom or merge tiles in outer space.">Лови рыбу с котом, строй мышиное царство или собирай 2048 на орбите.</p>
+      <div class="actions">
+        <a class="pill blue" href="#games"><span data-en="All games">Все игры</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+        <button class="pill white" id="random"><svg aria-hidden="true"><use href="#dice"/></svg><span data-en="Surprise me">Мне повезёт</span></button>
       </div>
     </div>
-  </header>
-
-  <main id="content">
-    <section class="shell hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow" data-i18n="heroEyebrow">ANDROID / ТРИ ИГРЫ / ОДНА СТУДИЯ</p>
-        <h1 id="hero-title">
-          <span class="hero-word hero-word--ink" data-i18n="heroWordOne">ВКЛЮЧАЙ</span>
-          <span class="hero-word hero-word--lime" data-i18n="heroWordTwo">ЛОГИКУ.</span>
-          <span class="hero-word hero-word--coral" data-i18n="heroWordThree">ИЛИ АЗАРТ.</span>
-        </h1>
-        <p class="hero-intro" data-i18n="heroIntro">КоМа Студия делает мобильные игры, в которые легко войти. Выберите спокойную партию или быстрый прогресс.</p>
-        <div class="hero-actions">
-          <a class="button button--ink" href="https://www.rustore.ru/catalog/app/com.koma.russiancheckers" target="_blank" rel="noopener noreferrer" data-active-store-link><span data-i18n="heroOpen">Открыть выбранную игру</span><span aria-hidden="true">↗</span></a>
-          <a class="button button--soft" href="#games"><span data-i18n="heroAll">Все игры</span><span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-
-      <div class="game-console reveal" data-console>
-        <div class="console-bar">
-          <p class="console-kicker" data-i18n="selectorLabel">ВЫБОР РЕЖИМА / 01</p>
-          <span class="console-counter" data-stage-counter>01 / 03</span>
-        </div>
-        <div class="game-tabs" role="tablist" aria-label="Выберите игру" data-i18n-aria="selectorAria">
-          <button class="game-tab is-active" id="tab-checkers" type="button" role="tab" aria-selected="true" aria-controls="game-stage" tabindex="0" data-game="checkers">
-            <span>01</span><strong data-i18n="tabCheckers">ДУМАТЬ / ШАШКИ</strong>
-          </button>
-          <button class="game-tab" id="tab-clicker" type="button" role="tab" aria-selected="false" aria-controls="game-stage" tabindex="-1" data-game="clicker">
-            <span>02</span><strong data-i18n="tabClicker">ТАПАТЬ / КЛИКЕР</strong>
-          </button>
-          <button class="game-tab" id="tab-meme" type="button" role="tab" aria-selected="false" aria-controls="game-stage" tabindex="-1" data-game="meme">
-            <span>03</span><strong data-i18n="tabMeme">АРСЕНАЛ / МЕМЫ</strong>
-          </button>
-        </div>
-        <div class="game-stage" id="game-stage" role="tabpanel" aria-live="polite" aria-labelledby="tab-checkers" data-game-stage data-tone="lime">
-          <div class="stage-art" aria-hidden="true">
-            <div class="stage-cross"></div>
-            <div class="stage-ring"></div>
-            <img class="stage-icon" src="https://static.rustore.ru/imgproxy/S_-r8M7lbxUd-ukBQhzLB4ZWll-Zy1n79whHn_9-prg/preset:vk_og_img/plain/https://static.rustore.ru/2026/8/10/66/apk/2063745241/content/ICON/3715ad90-2285-4666-ab97-f5ab9533d7c9.png@webp" referrerpolicy="no-referrer" alt="" data-stage-icon>
-            <span class="stage-sticker" data-stage-sticker>THINK FIRST</span>
-          </div>
-          <div class="stage-copy">
-            <div class="stage-meta"><span class="stage-tag" data-stage-tag>СТРАТЕГИЯ · 0+</span><span class="stage-platform">ANDROID / RUSTORE</span></div>
-            <h2 data-stage-title>Русские шашки</h2>
-            <p class="stage-description" data-stage-description>Классическая партия с другом или против компьютера. Простые правила и пространство для тактики.</p>
-            <a class="button stage-link" href="https://www.rustore.ru/catalog/app/com.koma.russiancheckers" target="_blank" rel="noopener noreferrer" data-stage-link><span data-stage-link-label>Открыть в RuStore</span><span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="ticker" data-marquee aria-hidden="true">
-      <div class="ticker-track" data-marquee-track>
-        <span data-marquee-item>THINK ✦ TAP ✦ PLAY ✦ RETRY ✦ ANDROID ✦ KOMA PLAYLAB ✦ </span>
+  </section>
+  <section id="games" aria-labelledby="catalog-title">
+    <div class="tools">
+      <h2 id="catalog-title"><span data-en="All games">Все игры</span><span id="count"></span></h2>
+      <div id="filters" role="group" aria-label="Категории" data-label="Categories"></div>
+    </div>
+    <div class="sr" id="summary" role="status"></div>
+    <ul class="grid" id="list"></ul>
+  </section>
+  <section id="about" aria-labelledby="about-title">
+    <div>
+      <h2 id="about-title" data-en="About the studio">О студии</h2>
+      <p data-en="We’re Konstantin Vasiliev and Maxim Omelchenko, co-founders of KoMaStudio. We make games for Android and publish them on RuStore.">Мы — Константин Васильев и Максим Омельченко, сооснователи KoMaStudio. Создаём игры для Android и публикуем их в RuStore.</p>
+      <div class="links">
+        <a class="portfolio" href="https://kezerio.github.io/kezerio-qa-portfolio/"><span data-en="Konstantin’s portfolio">Портфолио Константина</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://www.rustore.ru/catalog/developer/68qmw6r4" target="_blank" rel="noopener noreferrer"><span data-en="RuStore profile">Профиль в RuStore</span><svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </div>
-
-    <section class="shell games" id="games" aria-labelledby="games-title">
-      <div class="section-head reveal">
-        <div><p class="section-code" data-i18n="gamesCode">ИГРЫ / 03</p><h2 id="games-title" data-i18n-html="gamesTitle">Выберите<br><i>свой темп.</i></h2></div>
-        <p data-i18n="gamesIntro">Три игры с разным характером. Выбирайте стратегию, быстрый кликер или кубический арсенал в RuStore.</p>
-      </div>
-
-      <div class="game-list">
-        <article class="game-card reveal" data-tone="lilac">
-          <span class="game-index">01 / CALM</span>
-          <div class="game-visual" data-tilt-card>
-            <img src="https://static.rustore.ru/imgproxy/S_-r8M7lbxUd-ukBQhzLB4ZWll-Zy1n79whHn_9-prg/preset:vk_og_img/plain/https://static.rustore.ru/2026/8/10/66/apk/2063745241/content/ICON/3715ad90-2285-4666-ab97-f5ab9533d7c9.png@webp" referrerpolicy="no-referrer" alt="Иконка игры Русские шашки" data-i18n-alt="checkersAlt">
-          </div>
-          <div class="game-content">
-            <span class="tag" data-i18n="checkersTag">Стратегия · 0+</span>
-            <h3 data-i18n="checkersTitle">Русские шашки</h3>
-            <p class="game-description" data-i18n="checkersDescription">Классические русские шашки для партии с другом или игры против компьютера. Удобное управление и тактические решения.</p>
-            <div class="game-meta" aria-label="Особенности игры" data-i18n-aria="featuresLabel"><span data-i18n="checkersFeatureOne">Для двоих</span><span data-i18n="checkersFeatureTwo">Игра с ИИ</span><span data-i18n="checkersFeatureThree">Классические правила</span></div>
-          </div>
-          <a class="game-open" href="https://www.rustore.ru/catalog/app/com.koma.russiancheckers" target="_blank" rel="noopener noreferrer" aria-label="Открыть Русские шашки в RuStore" data-i18n-aria="checkersOpen" data-magnetic>↗</a>
-        </article>
-
-        <article class="game-card reveal" data-tone="coral">
-          <span class="game-index">02 / FAST</span>
-          <div class="game-visual" data-tilt-card>
-            <img src="https://static.rustore.ru/imgproxy/599ypp7QAMEqnysWEGfSeEv78ctYdh4lO70l325EHQc/preset:vk_og_img/plain/https://static.rustore.ru/2026/3/27/b9/apk/2063703643/content/ICON/18bff51e-37ce-4ab2-9416-0dfbde1bba7f.png@webp" referrerpolicy="no-referrer" alt="Иконка игры Мелстрой Кликер" data-i18n-alt="clickerAlt">
-          </div>
-          <div class="game-content">
-            <span class="tag" data-i18n="clickerTag">Казуальная · 18+</span>
-            <h3 data-i18n="clickerTitle">Мелстрой Кликер</h3>
-            <p class="game-description" data-i18n="clickerDescription">Динамичный кликер с уровнями, наградами, коллекциями и постоянным прогрессом. Каждый тап открывает следующий шаг.</p>
-            <div class="game-meta" aria-label="Особенности игры" data-i18n-aria="featuresLabel"><span data-i18n="clickerFeatureOne">Уровни</span><span data-i18n="clickerFeatureTwo">Награды</span><span data-i18n="clickerFeatureThree">Коллекции</span></div>
-          </div>
-          <a class="game-open" href="https://www.rustore.ru/catalog/app/com.mellstroy.clicker" target="_blank" rel="noopener noreferrer" aria-label="Открыть Мелстрой Кликер в RuStore" data-i18n-aria="clickerOpen" data-magnetic>↗</a>
-        </article>
-
-        <article class="game-card reveal" data-tone="sky" id="meme-clicker">
-          <span class="game-index">03 / ARSENAL</span>
-          <div class="game-visual" data-tilt-card>
-            <img src="assets/games/meme-clicker.png" width="512" height="512" loading="lazy" alt="Иконка игры Мем Кликер: кубический арсенал" data-i18n-alt="memeAlt">
-          </div>
-          <div class="game-content">
-            <span class="tag" data-i18n="memeTag">Кликер · арсенал</span>
-            <h3 data-i18n="memeTitle">Мем Кликер: кубический арсенал</h3>
-            <p class="game-description" data-i18n="memeDescription">Сражайтесь с кубическими противниками, собирайте оружие и улучшайте арсенал. Открывайте карты, выполняйте задания и пробуйте пять мини-игр.</p>
-            <div class="game-meta" aria-label="Особенности игры" data-i18n-aria="featuresLabel"><span data-i18n="memeFeatureOne">Оружие и улучшения</span><span data-i18n="memeFeatureTwo">Карты и задания</span><span data-i18n="memeFeatureThree">5 мини-игр</span></div>
-            <a class="game-policy" href="meme-clicker-privacy/" data-i18n="memePrivacyLink">Политика игры «Мем Кликер»</a>
-          </div>
-          <a class="game-open" href="https://www.rustore.ru/catalog/app/studio.koma.memeclicker" target="_blank" rel="noopener noreferrer" aria-label="Открыть Мем Кликер: кубический арсенал в RuStore" data-i18n-aria="memeOpen" data-magnetic>↗</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card reveal">
-        <div class="contact-copy">
-          <p class="contact-code" data-i18n="contactCode">СВЯЗЬ / 03</p>
-          <h2 id="contact-title" data-i18n-html="contactTitle">Есть идея?<br>Давайте <i>услышим.</i></h2>
-          <p data-i18n="contactText">Сообщите об ошибке, предложите улучшение или поделитесь впечатлением от игры.</p>
-        </div>
-        <div class="contact-actions">
-          <button class="button button--light" type="button" data-feedback-open><span data-i18n="feedbackOpen">Обратная связь</span><span aria-hidden="true">↗</span></button>
-          <a class="button button--ghost" href="https://kezerio.github.io/kezerio-qa-portfolio/" data-portfolio-link><span data-i18n="portfolioOpen">QA портфолио</span><span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-row">
-      <div class="footer-brand"><strong>KOMA / PLAYLAB</strong><span data-i18n="footerText">© 2026 КоМа Студия. Игры для Android.</span></div>
-      <div class="footer-links">
-        <a href="site-privacy/" data-site-privacy-link data-i18n="privacyLink">Политика сайта</a>
-        <a href="russian-checkers-privacy/" data-i18n="checkersPrivacyLink">Политика игры «Шашки»</a>
-        <a href="meme-clicker-privacy/" data-i18n="memePrivacyLink">Политика игры «Мем Кликер»</a>
-        <a href="app-ads.txt">app-ads.txt</a>
-      </div>
+    <div id="contact">
+      <h2 data-en="Feedback">Обратная связь</h2>
+      <p data-en="Found a bug or have an idea for the next update? Tell us which game you played and what you’d change.">Нашли ошибку или придумали идею для обновления? Расскажите нам, в какую игру играли и что хочется изменить.</p>
+      <button class="pill dark" data-write><svg aria-hidden="true"><use href="#chat"/></svg><span data-en="Contact us">Написать нам</span></button>
     </div>
-  </footer>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#top"><img alt="" src="assets/studio/mark.svg?v=c39cc2acb3">KoMaStudio</a>
+  <div class="legal">
+    <a href="#site-privacy" aria-haspopup="dialog" data-en="Site privacy">Политика сайта</a>
+    <a href="#personal-data-consent" aria-haspopup="dialog" data-en="Data consent">Согласие на обработку данных</a>
+    <a href="#russian-checkers-privacy" aria-haspopup="dialog" data-en="Checkers privacy">Политика «Шашек»</a>
+    <a href="#meme-clicker-privacy" aria-haspopup="dialog" data-en="Meme Clicker privacy">Политика «Мем Кликера»</a>
+    <a href="app-ads.txt" download="app-ads.txt">app-ads.txt</a>
+  </div>
+</footer>
+<dialog id="detail" aria-labelledby="game-title">
+  <button class="close circle" aria-label="Закрыть" data-label="Close" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  <div class="detail-top">
+    <img id="icon" alt="">
+    <div><h2 id="game-title"></h2><p id="meta"></p></div>
+  </div>
+  <p id="description"></p>
+  <a id="open-store" class="pill blue" target="_blank" rel="noopener noreferrer"><span data-en="View on RuStore">Открыть в RuStore</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+  <div class="links">
+    <button id="support" data-en="Game feedback">Написать об игре</button>
+    <a id="policy" aria-haspopup="dialog" data-en="Game privacy">Политика игры</a>
+  </div>
+</dialog>
+<dialog id="feedback" aria-labelledby="feedback-title">
+  <button class="close circle" aria-label="Закрыть" data-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  <h2 id="feedback-title" data-en="Contact us">Написать нам</h2>
+  <form method="post" action="https://formsubmit.co/aniyurotaxo084@gmail.com">
+    <label class="field"><span data-en="Game (optional)">Игра (необязательно)</span><select name="game"></select></label>
+    <div class="pair">
+      <label class="field"><span data-en="Name *">Имя *</span><input name="name" maxlength="30" autocomplete="name" required></label>
+      <label class="field"><span data-en="Reply email *">Почта для ответа *</span><input type="email" name="email" maxlength="254" autocomplete="email" placeholder="name@example.com" required></label>
+    </div>
+    <label class="field"><span data-en="Message *">Сообщение *</span><textarea rows="4" name="message" maxlength="3000" required></textarea></label>
+    <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+    <small data-en="Please leave out payment details, ID numbers, medical records and other sensitive information.">Не указывайте паспортные, платёжные, медицинские и другие чувствительные данные.</small>
+    <div class="check">
+      <input id="consent" type="checkbox" name="consent" required>
+      <div><label for="consent" data-en="I consent to the processing of my data and have read the site privacy policy.">Я даю согласие на обработку введённых данных и ознакомлен с политикой сайта.</label>
+      <a href="#personal-data-consent" aria-haspopup="dialog" data-en="Consent">Согласие</a> ·
+      <a href="#site-privacy" aria-haspopup="dialog" data-en="Privacy policy">Политика</a></div>
+    </div>
+    <label class="check"><input type="checkbox" name="age_confirmation" required><span data-en="I’m 18 or older, or my legal representative is sending this message.">Мне исполнилось 18 лет либо сообщение отправляет мой законный представитель.</span></label>
+    <button class="pill blue" type="submit" data-en="Send">Отправить</button>
+    <div id="status" role="status"></div>
+  </form>
+</dialog>
+<dialog id="reader" aria-labelledby="paper-title">
+  <div class="paper-bar">
+    <button id="paper-back" type="button" autofocus><svg aria-hidden="true"><use href="#arrow"/></svg><span data-en="Back">Назад</span></button>
+    <div class="langs" role="group" aria-label="Язык документа" data-label="Document language">
+      <button type="button" lang="ru" data-paper-lang="ru" aria-label="Русский">RU</button>
+      <button type="button" lang="en" data-paper-lang="en" aria-label="English">EN</button>
+    </div>
+    <button class="close circle" type="button" aria-label="Закрыть" data-label="Close"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </div>
+  <div id="paper-scroll" tabindex="0" role="region" aria-labelledby="paper-title">
+    <div class="paper-heading">
+      <div class="brand"><img alt="" src="assets/studio/mark.svg?v=c39cc2acb3">KoMaStudio</div>
+      <h2 id="paper-title"></h2>
+      <p id="paper-date"></p>
+    </div>
+    <details id="paper-contents">
+      <summary></summary>
+      <ol></ol>
+    </details>
+    <article></article>
+    <div id="related" class="links">
+      <a href="#site-privacy"></a>
+      <a target="_blank" rel="noopener noreferrer"></a>
+    </div>
+    <div class="paper-tail">
+      <button class="pill blue" id="paper-return"></button>
+      <button class="circle" id="paper-top" aria-label="Наверх" data-label="Back to top"><svg aria-hidden="true"><use href="#down"/></svg></button>
+    </div>
+  </div>
+</dialog>
+<template id="meme-clicker-privacy.en"><p class="meta">Meme Clicker: Cube Arsenal · KoMaStudio<br>Updated October 17, 2026<br>Package name — <code>studio.koma.memeclicker</code></p>
+<p>Version 2026-10-17. This policy covers Meme Clicker, the Android package studio.koma.memeclicker on RuStore and Google Play and the browser version on Yandex Games.</p>
+<h2>1. Publisher and enquiries</h2>
+<p>Individual entrepreneur Konstantin Yuryevich Vasiliev, trading as KoMaStudio, publishes the game and is responsible for data processing within its own features. Send questions about data processing and requests for correction, restriction or deletion to aniyurotaxo084@gmail.com.</p>
+<p>This document describes the game’s features and integrated services. Android and Yandex Games use different advertising and payment integrations. External platforms also govern their own processing through the documents linked below.</p>
+<h2>2. Game progress and settings</h2>
+<p>The game saves coins, keys, experience and level, inventory, selected weapon, ammunition, durability, maps, waves, quests, achievements, mini-game results, rewards and settings. This allows you to continue playing, retain results and receive items correctly.</p>
+<p>Android stores progress in the app’s data on your device. The browser version uses Unity WebGL local storage. The game may keep a backup and a copy made before converting an older format. It has no dedicated game server for Android progress. Access to local data depends on your device, browser and storage settings.</p>
+<p>Android separately stores your advertising consent choice and identifies the documents it applies to. Resetting progress does not reset this choice.</p>
+<h2>3. Accounts and cloud saves on Yandex Games</h2>
+<p>If a signed-in Yandex account is available, the game tries to enable cloud saves through the Player API. It uses a unique player ID, a hash of the ID to associate the save with your account, a progress snapshot, and version, revision and save time information. Hashing an ID does not guarantee anonymity.</p>
+<p>The cloud snapshot includes a record of delivered purchases to prevent a receipt from granting the same items twice. When saves differ, you can choose which progress to keep. This version has no general switch for turning off cloud saves. Guest play and local progress work without a KoMaStudio account. The game does not receive your name or photo through the Player API.</p>
+<p>Yandex Games receives cloud progress under the <a href="https://yandex.ru/legal/confidential/ru/" target="_blank" rel="noopener noreferrer">Yandex privacy policy</a>. Clearing your browser does not automatically delete the save in your Yandex account.</p>
+<h2>4. Advertising on Android</h2>
+<p>The game uses Yandex Mobile Ads for optional rewarded ads. The SDK may transmit the device advertising ID if the app has permission, as well as data required to display and measure ads and related interactions. The game passes your consent choice to the SDK. Yandex services receive the data under the <a href="https://yandex.ru/legal/confidential/ru/" target="_blank" rel="noopener noreferrer">Yandex privacy policy</a>. The <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android" target="_blank" rel="noopener noreferrer">Mobile Ads documentation</a> describes the data the SDK may handle.</p>
+<p>Sharing location via Mobile Ads settings is disabled. The game does not request camera, microphone, contacts or precise location permissions. External services may still infer your region from network information.</p>
+<p>Android dependencies include AppMetrica and advertising analytics components. They may process technical device and app information, installation source, identifiers, diagnostics and ad interactions to measure ad performance and reliability. The game makes no direct calls to send a player’s name, email or separate profile to AppMetrica. See <a href="https://appmetrica.yandex.ru/docs/ru/new-users/data-security" target="_blank" rel="noopener noreferrer">AppMetrica data security</a> and the <a href="https://yandex.ru/legal/dpa_appmetrica/ru/" target="_blank" rel="noopener noreferrer">data processing agreement</a>. Including an SDK does not mean every possible category of data is sent on each launch.</p>
+<p>Pressing the button to watch an ad means you choose to earn a reward for watching it. That action alone does not grant consent to process personal data for advertising. Refusing consent leaves the game playable and does not guarantee that all ads or technical requests to external services will stop.</p>
+<h2>5. Purchases</h2>
+<p>The RuStore Android version uses RuStore Pay for coins and keys. Google Play builds may use Google Play Billing when available and fully configured by the seller, or RuStore Pay for users in Russia after an availability check. A paid purchase cannot start if setup is incomplete, the service is unavailable, the country is unconfirmed or the app signature does not match the payment service settings. Yandex Games uses its platform SDK payment methods. The Yandex Advertising Network does not handle purchases of packs for real money.</p>
+<p>In the Google Play build with RuStore Pay, Google Play BillingClient requests the Google Play account country before payment. An RU result is used to check availability. Device language and locale cannot replace this check. The game does not save the response in your progress or use it for ads, tracking or player profiling. In this build, Google Play Billing does not charge you. RuStore Pay provides the payment screen even without the RuStore app installed.</p>
+<p>The game handles the product ID, price from the SDK, purchase status and receipt ID or token. For Google Play, the game checks the receipt’s RSA signature locally and uses the token to confirm delivery of a consumable after saving the reward. A token hash in the delivery log prevents a repeated callback or restoration from granting a pack twice. The game has no payment verification server of its own. It stores the delivery record alongside the balance to prevent duplicate credits and recover incomplete deliveries.</p>
+<p>Google Play processes payment, account, device and transaction data as part of its service. See the <a href="https://policies.google.com/privacy?hl=ru" target="_blank" rel="noopener noreferrer">Google privacy policy</a>. The app’s public licensing key is neither a password nor a private user key.</p>
+<p>The payment platform and its partners provide payment forms and payment method information and process banking data. KoMaStudio game code does not receive your card number, CVC or banking password. RuStore may process account, device and transaction information beyond the fields it returns to the game. See the <a href="https://www.rustore.ru/help/legal/privacy-policy-users" target="_blank" rel="noopener noreferrer">RuStore user privacy policy</a> and <a href="https://yandex.ru/legal/confidential/ru/" target="_blank" rel="noopener noreferrer">Yandex privacy policy</a>. Advertising consent does not grant general consent for payment or the payment platform’s processing.</p>
+<h2>6. Purposes, grounds and processing activities</h2>
+<p>The game uses progress, settings and the delivery log to provide the features you choose and fulfil purchases. Contact details and enquiries are used only to handle and respond to your request. You make your advertising choice voluntarily in a separate action. Processing that requires consent relies on that consent. Processing required by law is independent of your advertising choice.</p>
+<p>For these purposes the data may be collected, recorded, stored, updated, used and transmitted to the relevant service automatically. When the grounds for processing cease, the publisher can delete or anonymise data it can access. The game has no built-in chat, personal photo upload form or separate account registration.</p>
+<h2>7. Retention</h2>
+<ul>
+<li>Local saves, backups and purchase delivery records remain until you clear the relevant app or browser data. The game does not delete them automatically after a set number of days. An updated record may replace the previous local state.</li>
+<li>The local consent setting remains until you change it or clear the data. A positive choice applies only to the matching version of the documents.</li>
+<li>Yandex Games retains cloud progress for as long as the account save is available. The game sets no separate automatic deletion period. Platform retention and deletion follow the platform’s own rules.</li>
+<li>The publisher keeps enquiries as long as needed to address the request and meet related obligations. When that purpose ends, the publisher deletes the data unless the law requires retention.</li>
+<li>External services retain advertising, technical and payment data under their own policies and applicable requirements. The publisher sets no single retention period for those services’ databases.</li>
+</ul>
+<h2>8. Changing preferences, deletion and rights</h2>
+<p>On Android, change your advertising choice in Data and advertising settings. The SDK receives your refusal. A previous positive choice no longer applies when the published documents change version. Changing this setting does not confirm that a recipient has deleted previously processed data.</p>
+<p>You can remove local progress by clearing app data in Android settings or site data in your browser. This may permanently erase results. Your device or platform may handle uninstallation, operating system backups and the cloud account separately.</p>
+<p>For requests about data held by the publisher, email aniyurotaxo084@gmail.com with the game, platform and nature of your request. If needed, we will ask for the minimum information required to locate the data and confirm your authority. Do not send passwords, card details or unnecessary documents. You may need to contact Yandex or RuStore directly for data they control. The publisher cannot access all of their data and makes no promise that one local action will delete them.</p>
+<p>You may request information on processing, correction, restriction or cessation of processing and deletion where grounds exist. You may also contact the competent authority or a court. Requests are reviewed within the time limits set by applicable law.</p>
+<h2>9. Access and protection</h2>
+<p>Android and the browser protect local data. You are responsible for access to your device and account. The publisher limits processing to the stated purposes. This policy gives no guarantee of zero risk or of separate encryption of local game saves by the game itself.</p>
+<p>External services use infrastructure under their own terms. This document makes no claim that all their servers are in one country or that transfers outside Russia are excluded. Services may be used only where the required legal grounds exist. If an action by a minor requires a legal representative’s consent, that consent must be obtained. The game does not verify age against identity documents.</p>
+<h2>10. This page and changes to the document</h2>
+<p>KoMaStudio document pages have no analytics counters, ads or data collection forms of their own. When GitHub Pages hosts them, GitHub may receive technical HTTP request data including your IP address and browser information. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub privacy statement</a>.</p>
+<p>The version at the beginning identifies the current edition. Material changes are published in a new edition. Where new consent is necessary, an earlier positive choice does not apply automatically.</p>
+</template>
+<template id="meme-clicker-privacy.ru"><p class="meta">Игра «Мем Кликер: кубический арсенал» · KoMaStudio<br>Дата обновления: 17 октября 2026 г.<br>Название пакета: <code>studio.koma.memeclicker</code></p>
+<p>Версия 2026-10-17. Игра «Мем Кликер: кубический арсенал» / Meme Clicker, Android-пакет studio.koma.memeclicker в RuStore и Google Play и браузерная версия в Яндекс Играх.</p>
+<h2>1. Издатель и обращения</h2>
+<p>Издатель игры и лицо, ответственное за обработку данных в рамках её собственных функций: ИП Васильев Константин Юрьевич, бренд KoMaStudio. Вопросы об обработке данных, запросы на уточнение, ограничение обработки или удаление направляйте на aniyurotaxo084@gmail.com.</p>
+<p>Настоящий документ описывает функции игры и подключённые сервисы. Android и Яндекс Игры используют разные рекламные и платёжные интеграции. Собственная обработка внешними платформами регулируется также их документами, указанными ниже.</p>
+<h2>2. Игровой прогресс и настройки</h2>
+<p>Игра сохраняет монеты, ключи, опыт и уровень, инвентарь, выбранное оружие, патроны, прочность, карты, волны, задания, достижения, результаты мини-игр, полученные награды и настройки. Эти сведения необходимы для продолжения игры, сохранения результатов и корректной выдачи предметов.</p>
+<p>На Android прогресс хранится в данных приложения на устройстве. В браузере используется локальное хранилище Unity WebGL. Игра может сохранять резервную копию и копию перед преобразованием старого формата. Собственный игровой сервер для Android-прогресса не используется. Доступность локальных данных зависит от устройства, браузера и настроек их хранилищ.</p>
+<p>Отдельно на Android сохраняется выбранное состояние рекламного согласия и идентичность документов, к которым оно относится. Эта настройка не зависит от обнуления игрового прогресса.</p>
+<h2>3. Аккаунт и облако в Яндекс Играх</h2>
+<p>Для доступного авторизованного аккаунта Яндекса игра пробует подключить облачный прогресс через Player API. Используются уникальный идентификатор игрока, его хеш для привязки сохранения, снимок прогресса и служебные сведения о версии, ревизии и времени сохранения. Хеш идентификатора не превращает данные в гарантированно анонимные.</p>
+<p>В облачный снимок входит журнал уже выданных покупок. Он нужен, чтобы одинаковая квитанция не начислялась повторно. Если обнаружены различающиеся сохранения, игра предлагает выбрать прогресс. Отдельный общий переключатель отключения облака в этой версии не предусмотрен. Гостевой режим и локальный прогресс доступны без собственного аккаунта KoMaStudio. Игра не получает из Player API имя и фотографию пользователя.</p>
+<p>Получателем облачного прогресса является платформа Яндекс Игры. Условия её обработки описаны в политике конфиденциальности Яндекса (<a href="https://yandex.ru/legal/confidential/ru/" rel="noopener noreferrer" target="_blank">https://yandex.ru/legal/confidential/ru/</a>). Очистка браузера не удаляет автоматически сохранение в аккаунте Яндекса.</p>
+<h2>4. Реклама на Android</h2>
+<p>Для добровольной рекламы с наградой используется Яндекс Mobile Ads. SDK может передавать рекламный идентификатор устройства, если доступ к нему разрешён приложению, и данные, необходимые для рекламного взаимодействия, в целях показа и оценки рекламы. Игра передаёт состояние рекламного согласия в SDK. Получатель: сервисы Яндекса согласно политике Яндекса (<a href="https://yandex.ru/legal/confidential/ru/" rel="noopener noreferrer" target="_blank">https://yandex.ru/legal/confidential/ru/</a>); состав предусмотренных SDK данных описан в документации Mobile Ads (<a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android" rel="noopener noreferrer" target="_blank">https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android</a>).</p>
+<p>Передача местоположения посредством настроек Mobile Ads отключена. Игровой код не запрашивает разрешения камеры, микрофона, контактов или точной геолокации. Это не исключает определения региона внешним сервисом по сетевым сведениям.</p>
+<p>Android-зависимости содержат AppMetrica и компоненты рекламной аналитики. Эти подсистемы могут обрабатывать технические сведения об устройстве и приложении, источнике установки, идентификаторах, диагностике и рекламных взаимодействиях для измерения рекламы и работоспособности. Игра не отправляет в AppMetrica пользовательские имя, email или отдельный игровой профиль собственными вызовами. Условия сервиса: AppMetrica: безопасность и данные (<a href="https://appmetrica.yandex.ru/docs/ru/new-users/data-security" rel="noopener noreferrer" target="_blank">https://appmetrica.yandex.ru/docs/ru/new-users/data-security</a>) и соглашение об обработке данных (<a href="https://yandex.ru/legal/dpa_appmetrica/ru/" rel="noopener noreferrer" target="_blank">https://yandex.ru/legal/dpa_appmetrica/ru/</a>). Наличие SDK не означает, что каждая предусмотренная им категория передаётся при каждом запуске.</p>
+<p>Нажатие кнопки просмотра рекламы является выбором получить игровую награду за просмотр. Оно само по себе не предоставляет рекламное согласие на обработку персональных данных. Отказ от положительного рекламного согласия не блокирует игру и не обещает отсутствия всей рекламы или всех технических запросов внешних сервисов.</p>
+<h2>5. Покупки</h2>
+<p>В Android-сборке для RuStore покупка монет и ключей выполняется через RuStore Pay. Варианты сборки для Google Play могут использовать Google Play Billing при доступности сервиса и завершённой настройке продавца либо RuStore Pay для пользователей из России после проверки доступности оплаты. Пока настройка не завершена, сервис недоступен, страна не подтверждена или подпись приложения не соответствует настройке платёжного сервиса, платная покупка не запускается. В Яндекс Играх используются платёжные методы SDK этой платформы. Рекламная сеть Яндекса не обрабатывает покупку наборов за реальные деньги.</p>
+<p>В варианте Google Play с RuStore Pay перед оплатой через Google Play BillingClient запрашивается страна аккаунта Google Play. Положительный ответ RU используется для проверки доступности этого способа оплаты. Язык и локаль устройства не заменяют проверку страны. Ответ не записывается в игровое сохранение, не используется для рекламы, отслеживания или создания профиля игрока. Google Play Billing в этом варианте не выполняет списание денег; окно оплаты предоставляет RuStore Pay, в том числе без установленного магазина RuStore.</p>
+<p>Игровой код обрабатывает идентификатор товара, цену из SDK, состояние покупки и идентификатор или токен квитанции. Для Google Play локально проверяется RSA-подпись квитанции; токен используется для подтверждения доставки расходуемого товара после сохранения награды. В журнале выдачи сохраняется хеш токена, чтобы повторный callback или восстановление не начислили один набор дважды. Собственного сервера проверки платежей у игры нет. Запись о выдаче сохраняется вместе с балансом для защиты от повторного начисления и восстановления незавершённой выдачи.</p>
+<p>Google Play обрабатывает платёжные сведения, данные аккаунта, устройства и транзакции в рамках своего сервиса. См. <a href="https://policies.google.com/privacy?hl=ru" rel="noopener noreferrer" target="_blank">политику конфиденциальности Google</a>. Открытый лицензионный ключ приложения не является паролем или закрытым ключом пользователя.</p>
+<p>Формы оплаты, сведения о способе оплаты и обработку банковских данных предоставляют платёжная платформа и её участники. Игровой код KoMaStudio не получает номер банковской карты, CVC или пароль банка. RuStore может обрабатывать данные аккаунта, устройства и транзакции в рамках своего сервиса; они не ограничиваются теми полями, которые возвращаются игре. См. политику конфиденциальности пользователей RuStore (<a href="https://www.rustore.ru/help/legal/privacy-policy-users" rel="noopener noreferrer" target="_blank">https://www.rustore.ru/help/legal/privacy-policy-users</a>) и политику Яндекса (<a href="https://yandex.ru/legal/confidential/ru/" rel="noopener noreferrer" target="_blank">https://yandex.ru/legal/confidential/ru/</a>). Пользовательское рекламное согласие не является универсальным согласием на оплату или обработку данных платёжной платформой.</p>
+<h2>6. Цели, основания и действия с данными</h2>
+<p>Прогресс, настройки и журнал выдачи используются для предоставления выбранных игровых функций и исполнения покупки. Контактные сведения и содержание обращений используются только для рассмотрения запроса и связи по нему. Рекламный выбор предоставляется добровольно отдельным действием; обработка, для которой необходимо согласие, осуществляется на его основании. Обязательная обработка, предусмотренная законом, не зависит от рекламного выбора.</p>
+<p>Применительно к перечисленным целям возможны автоматизированные сбор, запись, хранение, обновление, использование и передача соответствующему сервису, а при прекращении оснований: удаление или обезличивание в пределах доступных издателю данных. Игра не содержит собственного чата, формы загрузки личных фото или собственной регистрации аккаунта.</p>
+<h2>7. Сроки хранения</h2>
+<ul><li>Локальные сохранения, резервные копии и журнал выданных покупок сохраняются до очистки соответствующих данных приложения или браузера. Автоматическое удаление по истечении заданного количества дней в игре не реализовано. Обновление записи может заменять прежнее локальное состояние.</li>
+<li>Локальная настройка согласия хранится до её изменения или очистки данных. Положительный выбор учитывается только для совпадающей версии документов.</li>
+<li>Облачный прогресс хранится средствами Яндекс Игр, пока доступно соответствующее сохранение аккаунта; отдельный срок автоматического удаления игрой не установлен. Сроки и удаление на стороне платформы определяются её правилами.</li>
+<li>Обращения к издателю хранятся, пока это необходимо для рассмотрения запроса и исполнения связанных с ним обязанностей. При прекращении цели обработки данные удаляются, если сохранение не требуется законом.</li>
+<li>Рекламные, технические и платёжные данные внешних сервисов хранятся ими в соответствии с их политиками и применимыми требованиями. Издатель не назначает произвольный единый срок для баз этих сервисов.</li></ul>
+<h2>8. Изменение выбора, удаление и права</h2>
+<p>На Android рекламный выбор можно изменить в настройках «Данные и реклама». Отказ передаётся SDK; при смене версии опубликованных документов прежний положительный выбор не применяется. Изменение настройки не является подтверждением удаления уже обработанных данных у получателя.</p>
+<p>Локальный прогресс удаляется очисткой данных приложения в настройках Android либо очисткой данных сайта в браузере. Это может привести к необратимой потере результатов. Удаление приложения, резервные копии операционной системы и облачный аккаунт могут обрабатываться устройством или платформой отдельно.</p>
+<p>Для запроса о собственных данных издателя напишите на aniyurotaxo084@gmail.com, указав игру, платформу и суть запроса. При необходимости мы попросим минимальные сведения для поиска данных и проверки полномочий. Не присылайте пароли, реквизиты карты или документы, не нужные для запроса. Для данных, которыми управляет Яндекс или RuStore, может потребоваться обращение к соответствующему сервису. Издатель не имеет универсального доступа ко всем их данным и не обещает удалить их одним локальным действием.</p>
+<p>Пользователь может запросить сведения об обработке, уточнение, ограничение или прекращение обработки, удаление при наличии предусмотренных оснований, а также обратиться в уполномоченный орган или суд. Обращения рассматриваются в сроки, установленные применимым законодательством.</p>
+<h2>9. Доступ и защита</h2>
+<p>Локальные данные защищаются средствами Android и браузера; пользователь отвечает за доступ к своему устройству и аккаунту. Издатель ограничивает обработку заявленными целями. Политика не обещает отсутствие любых рисков или собственное шифрование локального игрового сохранения.</p>
+<p>Внешние сервисы используют инфраструктуру согласно своим условиям. Этот документ не утверждает, что все их серверы находятся в одной стране или что передача за пределы России исключена. Использование сервисов допускается только при необходимых правовых основаниях. Если для действия несовершеннолетнего требуется согласие законного представителя, его необходимо получить; игровой код не проверяет паспортный возраст пользователя.</p>
+<h2>10. Эта страница и изменения документа</h2>
+<p>На страницах документов KoMaStudio не установлены собственные счётчики, рекламные блоки или формы сбора данных. При размещении на GitHub Pages провайдер хостинга GitHub может получать технические данные HTTP-запросов, включая IP-адрес и сведения о браузере; см. политику GitHub (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a>).</p>
+<p>Актуальная редакция определяется указанной в начале версией. Изменения существенных условий публикуются в новой редакции. Если необходимо новое согласие, прежний положительный выбор не применяется автоматически.
+</p>
+</template>
+<template id="personal-data-consent.en"><p class="legal-notice">By selecting the separate checkbox under the feedback form and pressing Send, the user freely and in their own interest gives consent to the operator, the owner of kezerio.<wbr>github.<wbr>io operating under the name KoMaStudio in the Russian Federation, to process personal data under the following conditions.</p>
+<h2>1. Data</h2>
+<p>Name, email address, message text, submission date and time, page language and address, consent status, age confirmation, and technical information required to deliver the message.</p>
+<h2>2. Purpose</h2>
+<p>Receiving and reviewing the message, preparing a reply, resolving reported issues, and improving KoMaStudio products.</p>
+<h2>3. Data operations</h2>
+<p>Collection, recording, organisation, storage, correction, retrieval, use, transfer to technical delivery services, blocking, deletion, and destruction with and without automated means.</p>
+<h2>4. Transfer</h2>
+<p>To deliver the message, data is transferred to FormSubmit and the email provider through an encrypted connection. These services may use infrastructure outside the Russian Federation. See the <a href="#site-privacy">Website Privacy Policy</a> for details.</p>
+<h2>5. Duration and withdrawal</h2>
+<p>Consent remains valid until the processing purpose is fulfilled, but for no more than one year after the message is sent, or until it is withdrawn. To withdraw consent or request deletion, email <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a> from the address used in the original message.</p>
+<h2>6. Voluntary choice</h2>
+<p>Providing data is voluntary. The form cannot be submitted without consent, while all public pages remain available without restriction.</p>
+</template>
+<template id="personal-data-consent.ru"><p class="legal-notice">Устанавливая отдельную отметку под формой обратной связи и нажимая «Отправить», пользователь свободно, своей волей и в своём интересе даёт оператору, владельцу сайта kezerio.<wbr>github.<wbr>io, работающему под обозначением «KoMaStudio», Российская Федерация, согласие на обработку персональных данных на следующих условиях.</p>
+<h2>1. Данные</h2>
+<p>Имя, адрес электронной почты, текст обращения, дата и время отправки, язык и адрес страницы, сведения о согласии, подтверждение возраста, а также технические сведения, необходимые для передачи обращения.</p>
+<h2>2. Цель</h2>
+<p>Получение и рассмотрение обращения, подготовка ответа, устранение описанных ошибок и улучшение продуктов KoMaStudio.</p>
+<h2>3. Действия с данными</h2>
+<p>Сбор, запись, систематизация, хранение, уточнение, извлечение, использование, передача техническим сервисам доставки, блокирование, удаление и уничтожение с применением автоматизированных средств и без них.</p>
+<h2>4. Передача</h2>
+<p>Для доставки обращения данные передаются FormSubmit и сервису электронной почты по защищённому соединению. Эти сервисы могут использовать инфраструктуру за пределами Российской Федерации. Подробнее в <a href="#site-privacy">Политике конфиденциальности сайта</a>.</p>
+<h2>5. Срок и отзыв</h2>
+<p>Согласие действует до достижения цели обработки, но не более одного года с даты отправки обращения, либо до его отзыва. Отозвать согласие и запросить удаление данных можно письмом на <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a> с адреса, указанного в обращении.</p>
+<h2>6. Добровольность</h2>
+<p>Предоставление данных добровольно. Без согласия форма не отправляется, при этом пользователь может продолжать просмотр сайта без ограничений.</p>
+</template>
+<template id="russian-checkers-privacy.en"><p class="meta">Russian Checkers · KoMaStudio · Russia<br>Updated August 11, 2026</p>
+<h2>1. About the app</h2>
+<p>KoMaStudio developed Checkers for players of all ages. The game requires no account. It does not collect names, phone numbers, contacts, messages, photos, camera footage or microphone recordings.</p>
+<h2>2. Local data</h2>
+<p>The device stores the language, rules, sound and vibration settings, game statistics, hints and an ad counter. The game uses these data only to function and does not send them to the developer. To remove them, open Android settings and select Apps → Checkers → Storage → Clear data.</p>
+<h2>3. Advertising</h2>
+<p>The app uses only Yandex Mobile Ads. To display and measure ads, the advertising SDK and connected ad networks may process technical data, including the advertising ID, IP address, device model, OS version, language, ad information and interactions. They use these data to display ads, limit frequency, prevent fraud and produce statistics. The game does not receive the contents of these data.</p>
+<h2>4. Child protection and consent</h2>
+<p>The advertising SDK has age-related restrictions enabled and receives no consent for personalised advertising. This limits the use of data for personalisation. If the law or the advertising network’s requirements change, the app will request separate consent before enabling personalised ads.</p>
+<h2>5. Data transfers</h2>
+<p>Technical advertising data may be shared with Yandex LLC and ad network partners under their policies. Read the <a href="https://yandex.ru/legal/confidential/" target="_blank" rel="noopener noreferrer">Yandex privacy policy</a>.</p>
+<h2>6. Permissions</h2>
+<ul><li><b>Internet</b> — only for loading ads. The game is playable offline, although ads may not appear.</li><li><b>Vibration</b> — only for haptic feedback when making a move. You can turn it off in settings.</li></ul>
+<p>The app does not request access to your location, camera, microphone, contacts, SMS, files or personal storage.</p>
+<h2>7. Your rights</h2>
+<p>You can clear the game’s local data in Android settings and limit advertising or reset your advertising ID in your device settings.</p>
+<h2>8. Changes</h2>
+<p>The policy may change as features, SDKs or platform requirements change. The latest version is available in the app and through the public link in the app listing.</p>
+<h2>9. Contact</h2>
+<p>Developer — KoMaStudio, Russia<br>Email — <a href="mailto:kezkezerio@gmail.com">kezkezerio@gmail.com</a></p>
+</template>
+<template id="russian-checkers-privacy.ru"><p class="meta">Игра «Шашки» · KoMaStudio · Россия<br>Дата обновления: 11 августа 2026 г.</p>
+<h2>1. О приложении</h2>
+<p>«Шашки» разработано KoMaStudio. Возрастная аудитория — для всех. Игра не требует создания аккаунта и не собирает имя, номер телефона, контакты, сообщения, фотографии, записи с камеры или микрофона.</p>
+<h2>2. Локальные данные</h2>
+<p>На устройстве сохраняются настройки языка, правил, звука и вибрации, игровая статистика, подсказки и счётчик рекламы. Эти данные нужны только для работы игры и не отправляются разработчику. Их можно удалить в настройках Android: Приложения → Шашки → Хранилище → Очистить данные.</p>
+<h2>3. Реклама</h2>
+<p>В приложении используется только Yandex Mobile Ads. Для показа и измерения рекламы рекламный SDK и подключённые рекламные сети могут обрабатывать технические данные: рекламный идентификатор, IP-адрес, модель устройства, версию ОС, язык, сведения о рекламе и действиях с ней. Это требуется для показа рекламы, ограничения частоты, предотвращения мошенничества и статистики. Игра не получает содержание таких данных.</p>
+<h2>4. Защита детей и согласие</h2>
+<p>Для рекламного SDK включён возрастной режим и не передаётся согласие на персонализированную рекламу. Это ограничивает использование данных для персонализации. Если требования законодательства или рекламной сети изменятся, приложение запросит отдельное согласие до включения персонализированной рекламы.</p>
+<h2>5. Передача данных</h2>
+<p>Технические данные рекламы могут передаваться ООО «Яндекс» и партнёрам рекламной сети в соответствии с их правилами. Ознакомьтесь с <a href="https://yandex.ru/legal/confidential/" rel="noopener noreferrer" target="_blank">политикой конфиденциальности Яндекса</a>.</p>
+<h2>6. Разрешения</h2>
+<ul><li><b>Интернет</b> — только для загрузки рекламы. Без сети игра остаётся доступной, реклама может не показываться.</li><li><b>Вибрация</b> — только для тактильного отклика при ходе; её можно выключить в настройках.</li></ul>
+<p>Приложение не запрашивает доступ к геолокации, камере, микрофону, контактам, SMS, файлам или хранилищу пользователя.</p>
+<h2>7. Ваши права</h2>
+<p>Вы можете очистить локальные данные игры в настройках Android и ограничить рекламу или сбросить рекламный идентификатор в настройках устройства.</p>
+<h2>8. Изменения</h2>
+<p>Политика может обновляться при изменении функций, SDK или требований площадок. Актуальная версия доступна в приложении и по публичной ссылке в карточке приложения.</p>
+<h2>9. Контакт</h2>
+<p>Разработчик: KoMaStudio, Россия<br>E-mail: <a href="mailto:kezkezerio@gmail.com">kezkezerio@gmail.com</a></p>
+</template>
+<template id="site-privacy.en"><p class="legal-notice">This policy applies only to the KoMaStudio website. A <a href="#russian-checkers-privacy">separate application policy</a> applies to Russian Checkers.</p>
+<h2>1. Operator and contact</h2>
+<p>The personal data operator and website administrator is the website owner operating under the name KoMaStudio in the Russian Federation. For questions about processing, correction, deletion, or withdrawal of consent, write to <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>.</p>
+<h2>2. Data being processed</h2>
+<ul><li>when you use the feedback form: the name, email address, and message you provide;</li><li>consent status, age confirmation, page language, submission date and time, and page address;</li><li>technical data: GitHub Pages and FormSubmit may receive an IP address, request date and time, browser and device type, and HTTP headers needed to deliver and secure the website and form;</li><li>when images load from RuStore, that service may receive technical network request data.</li></ul>
+<p>The website does not request a phone number, passport, payment or medical data, precise location, contacts, photographs, camera access, or microphone access.</p>
+<h2>3. Purpose and basis</h2>
+<p>Form data is used only to receive the message, prepare a reply, resolve reported issues, and improve products. The basis is the user's separate and voluntary consent. Refusing to provide data does not limit access to the website, but it prevents a reply through the form.</p>
+<h2>4. How the form is submitted</h2>
+<p>After you press Send, the entered data is transferred through an encrypted HTTPS connection to FormSubmit for delivery to the operator's email inbox. FormSubmit and the email provider may process data on infrastructure outside the Russian Federation under their own rules. Do not send sensitive information through the form.</p>
+<h2>5. Retention and deletion</h2>
+<p>The operator keeps a message only as long as needed to reply and resolve the matter, but no longer than one year unless a longer period is required by law. Data is deleted after the purpose is fulfilled. Technical retention periods used by delivery and hosting services are governed by their own policies.</p>
+<h2>6. Cookies and analytics</h2>
+<p>The website code does not set cookies or use localStorage, advertising pixels, or web analytics. This is why the website does not show a formal consent banner for optional cookies. GitHub Pages and external services may use strictly necessary technical mechanisms and security logs under their own rules. If analytics or advertising cookies are added, this policy will be updated and visitors will receive a choice before those cookies are set.</p>
+<h2>7. Recipients and external services</h2>
+<ul><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub Pages / GitHub, Inc.</a>: website hosting and security logs;</li><li><a href="https://formsubmit.co/privacy.pdf" rel="noopener noreferrer" target="_blank">FormSubmit</a>: technical delivery of feedback and processing of request IP addresses and HTTP headers;</li><li>the email provider: message delivery and storage;</li><li><a href="https://www.rustore.ru/" rel="noopener noreferrer" target="_blank">RuStore</a>: game images and links to game pages.</li></ul>
+<h2>8. Your rights</h2>
+<p>You may request information about processing, ask for correction, blocking, or deletion of data, and withdraw consent. Send the request from the email address used in the original message to <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>. Withdrawal does not affect processing that was lawful before it was received.</p>
+<h2>9. Data security</h2>
+<p>The website uses HTTPS, data minimisation, field length limits, required consent checks, and automated submission protection. Only the operator should have access to received messages.</p>
+<h2>10. Children</h2>
+<p>The form is intended for adults. A message on behalf of a minor must be sent by their legal representative. Viewing public pages does not require a name or email address.</p>
+<h2>11. Policy changes</h2>
+<p>This policy is updated when website functions, processed data, or connected services change. The current version is always available at this page address.</p>
+</template>
+<template id="site-privacy.ru"><p class="legal-notice">Эта политика относится только к сайту KoMaStudio. Для игры «Русские шашки» действует <a href="#russian-checkers-privacy">отдельная политика приложения</a>.</p>
+<h2>1. Оператор и контакты</h2>
+<p>Оператор персональных данных и администратор сайта: владелец сайта, работающий под обозначением «KoMaStudio», Российская Федерация. По вопросам обработки, уточнения, удаления данных или отзыва согласия: <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>.</p>
+<h2>2. Какие данные обрабатываются</h2>
+<ul><li>при обращении через форму: указанное имя, адрес электронной почты и текст сообщения;</li><li>сведения о согласии, подтверждение возраста, язык страницы, дата и время отправки, адрес страницы;</li><li>технические данные: GitHub Pages и FormSubmit могут получить IP-адрес, дату и время запроса, тип браузера и устройства, а также HTTP-заголовки, необходимые для доставки сайта, формы и обеспечения безопасности;</li><li>при загрузке изображений с RuStore соответствующий сервис может получить технические данные сетевого запроса.</li></ul>
+<p>Сайт не запрашивает номер телефона, паспортные, платёжные, медицинские данные, точную геолокацию, контакты, фотографии, доступ к камере или микрофону.</p>
+<h2>3. Цели и основания обработки</h2>
+<p>Данные формы используются только для получения обращения, подготовки ответа, устранения ошибок и улучшения продуктов. Основание: отдельное, добровольное согласие пользователя. Отказ от предоставления данных не ограничивает просмотр сайта, но делает невозможным ответ через форму.</p>
+<h2>4. Как проходит отправка формы</h2>
+<p>После нажатия «Отправить» введённые данные передаются по защищённому HTTPS-соединению сервису FormSubmit для доставки письма оператору на электронную почту. FormSubmit и почтовый сервис могут обрабатывать данные на инфраструктуре за пределами Российской Федерации в соответствии со своими правилами. Не отправляйте через форму чувствительные сведения.</p>
+<h2>5. Хранение и удаление</h2>
+<p>Оператор хранит обращение только столько, сколько необходимо для ответа и разрешения вопроса, но не более одного года, если более длительное хранение не требуется законом. После достижения цели данные удаляются. Сроки технического хранения у сервисов доставки и хостинга определяются их собственными политиками.</p>
+<h2>6. Cookies и аналитика</h2>
+<p>Код сайта не устанавливает cookies, не использует localStorage, рекламные пиксели и системы веб-аналитики. Поэтому сайт не показывает формальный баннер согласия с необязательными cookies. Провайдер GitHub Pages и внешние сервисы могут применять строго необходимые технические механизмы и вести журналы безопасности по собственным правилам. Если на сайте появятся аналитические или рекламные cookies, политика будет обновлена, а до их установки появится отдельный выбор пользователя.</p>
+<h2>7. Получатели и внешние сервисы</h2>
+<ul><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub Pages / GitHub, Inc.</a>: размещение сайта и журналы безопасности;</li><li><a href="https://formsubmit.co/privacy.pdf" rel="noopener noreferrer" target="_blank">FormSubmit</a>: техническая доставка обращения, обработка IP-адреса и HTTP-заголовков запроса;</li><li>сервис электронной почты: доставка и хранение письма;</li><li><a href="https://www.rustore.ru/" rel="noopener noreferrer" target="_blank">RuStore</a>: изображения и переходы на страницы игр.</li></ul>
+<h2>8. Права пользователя</h2>
+<p>Пользователь вправе запросить сведения об обработке, потребовать уточнения, блокирования или удаления данных, а также отозвать согласие. Для этого отправьте письмо с адреса, указанного в обращении, на <a href="mailto:aniyurotaxo084@gmail.com">aniyurotaxo084@gmail.com</a>. Отзыв не влияет на законность обработки, выполненной до его получения.</p>
+<h2>9. Защита данных</h2>
+<p>Используются HTTPS, минимизация собираемых данных, ограничение длины полей, проверка обязательного согласия и защита формы от автоматических отправок. Доступ к полученным обращениям должен иметь только оператор.</p>
+<h2>10. Дети</h2>
+<p>Форма предназначена для совершеннолетних пользователей. Обращение от имени несовершеннолетнего должен отправлять его законный представитель. Просмотр общедоступных страниц сайта не требует предоставления имени или электронной почты.</p>
+<h2>11. Изменения политики</h2>
+<p>Политика обновляется при изменении функций сайта, состава данных или подключённых сервисов. Актуальная редакция всегда размещается по адресу этой страницы.</p>
+</template>
+<script>const storeApps={"com.mellstroy.clicker": ["https://www.rustore.ru/catalog/app/com.mellstroy.clicker", "assets/studio/game0.png?v=28a985e2bb"], "com.koma.russiancheckers": ["https://www.rustore.ru/catalog/app/com.koma.russiancheckers", "assets/studio/game1.png?v=83093a6296"], "studio.koma.facespa": ["https://www.rustore.ru/catalog/app/studio.koma.facespa", "assets/studio/game2.png?v=48d2721286"], "studio.koma.memeclicker": ["https://www.rustore.ru/catalog/app/studio.koma.memeclicker", "assets/studio/game3.png?v=363576a808"], "studio.koma.planettrisaurus": ["https://www.rustore.ru/catalog/app/studio.koma.planettrisaurus", "assets/studio/game4.png?v=b7684e6f46"], "studio.koma.mousekingdom": ["https://www.rustore.ru/catalog/app/studio.koma.mousekingdom", "assets/studio/game5.png?v=5684e2986c"], "studio.koma.catdepth": ["https://www.rustore.ru/catalog/app/studio.koma.catdepth", "assets/studio/game6.png?v=32511a3adb"], "studio.koma.orbit2048": ["https://www.rustore.ru/catalog/app/studio.koma.orbit2048", "assets/studio/game7.png?v=75b7ef2c11"]};
+// The IDs also identify the icons and links in the shared RuStore catalogue.
+const filters = {
+  all: ['Все', 'All'],
+  logic: ['На логику', 'Logic'],
+  arcade: ['Аркады', 'Arcade'],
+  click: ['Кликеры', 'Clickers'],
+  sim: ['Симуляторы', 'Simulators']
+}
+const games = [
+  {
+    id:'studio.koma.catdepth', age:0, group:'arcade',
+    title:['Кот и глубина', 'Cat and the Deep'], genre:['Рыбалка','Fishing'],
+    text:['Проведи крючок между медузами и попробуй достать сундук со дна бухты. На обратном пути можно поймать целую стайку рыб. Продай улов, удлини леску и отправляйся к следующему острову.',
+          'Steer your hook past the jellyfish to reach a chest on the seabed. Catch a whole school of fish on the way up, sell your haul and upgrade your line before sailing to the next island.']
+  },
+  {
+    id:'studio.koma.orbit2048', age:6, group:'logic',
+    title:['Орбита 2048','Orbit 2048'], genre:['Головоломка','Puzzle'],
+    text:['Сдвигай плитки и соединяй одинаковые числа. С первой плиткой 2048 игра продолжается. У каждого из шести пилотов свои правила, а если закончатся ходы, расчистить поле поможет луч.',
+          'Slide tiles together to merge matching numbers. Keep going past 2048 and discover how each of the six pilots changes the rules. Out of moves? Use a beam to clear a tile.']
+  },
+  {
+    id:'studio.koma.mousekingdom', age:6, group:'logic',
+    title:['Мышиное царство','Mouse Kingdom'], genre:['Головоломка','Puzzle'],
+    text:['Соедини двух мышат, чтобы открыть новую профессию. Из учеников получаются пекари, а из пекарей — садовники. Обустрой 40 этажей, загляни в мастерские и доберись до тронного зала.',
+          'Merge two mice to unlock a new trade. Apprentices become bakers and bakers become gardeners. Explore workshops and mini-games across 40 floors on your way to the throne room.']
+  },
+  {
+    id:'com.koma.russiancheckers', age:0, group:'logic',
+    title:['Русские шашки','Russian Checkers'], genre:['Настольная игра','Board game'],
+    text:['Сыграйте вдвоём на одном телефоне или потренируйтесь против компьютера. Проводите шашки в дамки, выстраивайте цепочки взятий и продумывайте следующий ход. Играть можно без интернета.',
+          'Pass the phone to a friend or practise against the computer. Plan a chain of captures and crown your pieces in a classic game of Russian checkers, even offline.'],
+    policy:'russian-checkers-privacy'
+  },
+  {
+    id:'studio.koma.memeclicker', age:12, group:'click',
+    title:['Мем Кликер','Meme Clicker'], genre:['Экшен','Action'],
+    full:['Мем Кликер: кубический арсенал','Meme Clicker: Cube Arsenal'],
+    text:['Побеждай кубических противников, открывай оружие и улучшай арсенал. Между боями можно пройти задание или переключиться на одну из пяти мини-игр.',
+          'Take on cube enemies, unlock weapons and upgrade your arsenal. Between battles, try a quest or one of five mini-games.'],
+    policy:'meme-clicker-privacy'
+  },
+  {
+    id:'studio.koma.planettrisaurus', age:0, group:'sim',
+    title:['Сокровища планет','Planet Treasures'], genre:['Поиск предметов','Hidden objects'],
+    text:['На 45 планетах под слоем пыли спрятаны редкие находки. Приблизь поверхность, пройдись по ней металлоискателем и аккуратно очисти каждый предмет кисточкой для своей коллекции.',
+          'Rare objects lie buried in the dust of 45 planets. Zoom in, follow the metal detector and brush away the dust to fill your collection.']
+  },
+  {
+    id:'studio.koma.facespa', age:16, group:'sim',
+    title:['Уход за кожей','Skin Care'], genre:['Симулятор','Simulator'],
+    full:['Уход за кожей — дави прыщи','Skin Care — Pimple Popper'],
+    text:['Рассмотри лицо крупным планом, найди все точки и своди пальцы на экране, чтобы убрать их. У каждого из 15 персонажей свои реакции. Таймера нет, а звуки можно настроить под себя.',
+          'Zoom in and pinch each spot to clear it. Meet 15 characters with their own reactions, customise the sound effects and take your time. There’s no clock.']
+  },
+  {
+    id:'com.mellstroy.clicker', age:18, group:'click',
+    title:['Мелстрой Кликер','Mellstroy Clicker'], genre:['Кликер','Clicker'],
+    text:['Нажимай на экран, проходи уровни и открывай новые сцены. По мере прохождения можно собирать коллекции, получать игровые награды и выбирать улучшения.',
+          'Tap to progress through levels and unlock new scenes. Earn in-game rewards, choose upgrades and build your collections as you play.']
+  }
+]
 
-  <button class="back-to-top" type="button" data-back-to-top aria-label="Наверх"><span aria-hidden="true">↑</span></button>
-  <div class="sr-only" role="status" aria-live="polite" data-brand-status></div>
+'use strict'
+const $ = selector => document.querySelector(selector)
+const page = document.documentElement
+const url = new URL(location.href)
+const profile = 'https://kezerio.github.io/kezerio-qa-portfolio/'
+const detail = $('#detail')
+const feedback = $('#feedback')
+const form = $('form')
+const choice = form.elements.game
+const state = $('#status')
+const send = $('form button[type="submit"]')
+const menu = $('#menu')
+const toggle = $('#toggle')
+let lang = url.searchParams.get('lang')==='en'?'en':'ru'
+let selected = 'all'
+let activeGame
+const t = pair => pair[lang==='en'?1:0]
+const copy = (ru,en) => t([ru,en])
+const ui = Array.from(document.querySelectorAll('[data-en]'), elem=>[elem,elem.textContent])
+const labels = Array.from(document.querySelectorAll('[data-label]'),elem=>[elem,elem.getAttribute('aria-label')])
+const icons = {arrow:'<svg aria-hidden="true"><use href="#arrow"/></svg>'}
 
-  <dialog class="feedback-dialog" data-feedback-dialog aria-labelledby="feedback-title">
-    <form class="feedback-form" id="feedback-form" action="https://formsubmit.co/aniyurotaxo084@gmail.com" method="POST" target="_blank" rel="noopener noreferrer">
-      <input type="hidden" name="_subject" value="KoMa Studio feedback">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="submitted_from" value="https://kezerio.github.io/">
-      <header class="feedback-header">
-        <div><p data-i18n="feedbackCode">ОБРАТНАЯ СВЯЗЬ / БЕЗ РЕГИСТРАЦИИ</p><h2 id="feedback-title" data-i18n-html="feedbackTitle">Расскажите<br><i>по делу.</i></h2></div>
-        <button class="dialog-close" type="button" data-feedback-close aria-label="Закрыть форму" data-i18n-aria="feedbackClose">×</button>
-      </header>
-      <p class="dialog-intro" data-i18n="feedbackIntro">Можно сообщить об ошибке, предложить улучшение или поделиться впечатлением. Поля с * обязательны.</p>
-      <div class="feedback-grid">
-        <label class="field"><span><b data-i18n="feedbackName">Имя *</b><output data-name-count>0 / 30</output></span><input type="text" name="name" maxlength="30" autocomplete="name" required placeholder="До 30 символов" data-i18n-placeholder="feedbackNamePlaceholder"></label>
-        <label class="field"><span><b data-i18n="feedbackEmail">Email для ответа *</b></span><input type="email" name="email" maxlength="254" autocomplete="email" required placeholder="name@example.com"></label>
-        <label class="field field--message"><span><b data-i18n="feedbackMessage">Сообщение *</b><output data-message-count>0 / 3000</output></span><textarea name="message" maxlength="3000" required placeholder="Что вы заметили?" data-i18n-placeholder="feedbackMessagePlaceholder"></textarea></label>
-      </div>
-      <label class="honeypot" aria-hidden="true"><span>Company</span><input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-      <p class="privacy-note" data-i18n="feedbackWarning">Не отправляйте паспортные, платёжные, медицинские и другие чувствительные сведения.</p>
-      <div class="consent-list">
-        <div class="consent-item"><input id="feedback-consent" type="checkbox" name="consent" required><div><label for="feedback-consent" data-i18n="feedbackConsent">Я даю согласие на обработку введённых данных и ознакомлен с политикой сайта.</label> <a href="personal-data-consent/" target="_blank" rel="noopener noreferrer" data-consent-page-link data-i18n="consentLink">Согласие ↗</a> <a href="site-privacy/" target="_blank" rel="noopener noreferrer" data-site-privacy-link data-i18n="privacyShortLink">Политика ↗</a></div></div>
-        <label class="consent-item"><input type="checkbox" name="age_confirmation" required><span data-i18n="feedbackAge">Мне исполнилось 18 лет либо сообщение отправляет мой законный представитель.</span></label>
-      </div>
-      <div class="form-actions">
-        <button class="button button--ink" type="submit" data-feedback-submit data-i18n="feedbackSubmit">Отправить</button>
-        <p class="form-status" role="status" aria-live="polite" data-feedback-status></p>
-      </div>
-    </form>
-  </dialog>
+function showGames(){
+  const visible = games.filter(g=>selected==='all'||g.group===selected)
+  for(const button of $('#filters').children){
+    button.setAttribute('aria-pressed',String(button.dataset.filter===selected))
+  }
+  $('#count').textContent=visible.length
+  $('#summary').textContent=copy('Показано игр — ','Games shown — ')+visible.length
+  $('#list').innerHTML=visible.map(g=>`<li>
+    <button class="game" data-game="${g.id}" aria-haspopup="dialog">
+      <span class="cover"><img draggable="false" alt="" width="500" height="500" src="${storeApps[g.id][1]}"></span>
+      <span class="caption"><span><strong>${t(g.title)}</strong><small>${t(g.genre)} · ${g.age}+</small></span>${icons.arrow}</span>
+    </button>
+  </li>`).join('')
+}
+function render(){
+  page.lang=lang
+  document.title=copy('KoMaStudio — Игры для Android','KoMaStudio — Games for Android')
+  $('meta[name="description"]').content=copy('KoMaStudio — игровая студия Константина Васильева и Максима Омельченко. Выбери игру для Android и скачай её в RuStore.','Explore Android games by KoMaStudio, founded by Konstantin Vasiliev and Maxim Omelchenko. Download them on RuStore.')
+  for(const [element,ru] of ui)element.textContent=copy(ru,element.dataset.en)
+  for(const [element,ru] of labels)element.setAttribute('aria-label',copy(ru,element.dataset.label))
+  document.querySelectorAll('[data-lang]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.lang===lang)))
+  document.querySelectorAll('.portfolio').forEach(a=>a.href=profile+'?lang='+lang)
+  $('#filters').innerHTML=Object.entries(filters).map(([id,name])=>`<button data-filter="${id}">${t(name)}</button>`).join('')
+  const saved=choice.value
+  choice.replaceChildren(new Option(copy('Общий вопрос','General enquiry'),''),...games.map(g=>new Option(t(g.title),g.id)))
+  choice.value=saved
+  showGames()
+}
+function showDetail(game){
+  activeGame=game
+  const [link,img]=storeApps[game.id]
+  $('#icon').src=img
+  $('#game-title').textContent=t(game.full||game.title)
+  $('#description').textContent=t(game.text)
+  $('#meta').textContent=t(game.genre)+' · Android · '+game.age+'+'
+  $('#open-store').href=link
+  $('#policy').hidden=!game.policy
+  if(game.policy)$('#policy').href='#'+game.policy
+  else $('#policy').removeAttribute('href')
+  detail.showModal()
+  detail.scrollTop=0
+}
+$('#list').addEventListener('click',event=>{
+  const card=event.target.closest('[data-game]')
+  if(card)showDetail(games.find(g=>g.id===card.dataset.game))
+})
+document.querySelectorAll('a[href="#games"]').forEach(link=>link.addEventListener('click',()=>{
+  if(selected!=='all'){
+    selected='all'
+    showGames()
+  }
+}))
+$('#filters').addEventListener('click',event=>{
+  if(!event.target.matches('button'))return
+  selected=event.target.dataset.filter
+  showGames()
+})
+$('#random').addEventListener('click',()=>{
+  const pool=games.filter(g=>g!==activeGame)
+  showDetail(pool[Math.floor(Math.random()*pool.length)])
+})
+document.querySelector('.langs').addEventListener('click',event=>{
+  const next=event.target.dataset.lang
+  if(!next||lang===next)return
+  lang=next
+  render()
+  // Local file URLs cannot always be rewritten with a new query.
+  if(location.protocol!=='file:'){
+    const updated=new URL(location.href)
+    updated.searchParams.set('lang',lang)
+    history.replaceState(null,'',updated.href)
+  }
+})
+function setMenu(open){
+  toggle.setAttribute('aria-expanded',String(open))
+  menu.classList.toggle('open',open)
+}
+toggle.addEventListener('click',()=>setMenu(!menu.classList.contains('open')))
+document.addEventListener('click',e=>{
+  if(!toggle.contains(e.target))setMenu(false)
+})
+document.addEventListener('focusin',e=>{
+  if(!menu.contains(e.target)&&!toggle.contains(e.target))setMenu(false)
+})
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&menu.classList.contains('open')){
+    setMenu(false)
+    toggle.focus()
+  }
+})
+toggle.addEventListener('keydown',e=>{
+  if(menu.classList.contains('open')&&e.key==='Tab'&&!e.shiftKey){
+    e.preventDefault()
+    menu.querySelector('a').focus()
+  }
+})
+for(const modal of [detail,feedback]){
+  modal.querySelector('.close').addEventListener('click',()=>modal.close())
+  modal.addEventListener('click',e=>{
+    if(e.target!==modal)return
+    const box=modal.getBoundingClientRect()
+    if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)modal.close()
+  })
+}
+function write(gameId=''){
+  if(!send.disabled){
+    choice.value=gameId
+    state.textContent=''
+    state.removeAttribute('data-state')
+  }
+  feedback.showModal()
+  feedback.scrollTop=0
+}
+document.querySelectorAll('[data-write]').forEach(btn=>btn.addEventListener('click',()=>{
+  if(menu.contains(btn)){
+    setMenu(false)
+    toggle.focus()
+  }
+  write()
+}))
+$('#support').addEventListener('click',()=>write(activeGame.id))
+function status(type,message){
+  state.dataset.state=type
+  state.textContent=message
+}
+for(const input of [form.elements.name,form.elements.message]){
+  input.addEventListener('input',()=>input.setCustomValidity(''))
+}
+form.addEventListener('submit',async e=>{
+  e.preventDefault()
+  const data = new FormData(form)
+  if(send.disabled||data.get('_honey'))return
+  for(const name of ['name','message']){
+    if(!data.get(name).trim()){
+      form.elements[name].setCustomValidity(copy('Заполните это поле.','Please fill out this field.'))
+      form.reportValidity()
+      return
+    }
+  }
+  const game=games.find(g=>g.id===choice.value)
+  const email=data.get('email').trim()
+  const payload={
+    name:data.get('name').trim(),email,message:data.get('message').trim(),
+    consent_to_personal_data_processing:'Yes',age_confirmation:'Yes',
+    language:lang,submitted_from:location.protocol==='https:'?location.origin+location.pathname:'KoMaStudio',submitted_at:new Date().toISOString(),
+    _replyto:email,_subject:'KoMaStudio feedback',_template:'table'
+  }
+  if(game)payload.game=t(game.title)+' ('+game.id+')'
+  send.disabled=true
+  const topic=choice.value
+  const controller=new AbortController()
+  const timeout=setTimeout(()=>controller.abort(),15000)
+  form.querySelectorAll('input,textarea,select').forEach(field=>field.disabled=true)
+  status('pending',copy('Отправляем…','Sending…'))
+  try{
+    const response=await fetch(form.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{
+      method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(payload),signal:controller.signal
+    })
+    if(!response.ok||String((await response.json()).success)!=='true')throw new Error('Unconfirmed')
+    form.reset()
+    choice.value=topic
+    status('sent',copy('Спасибо! Сообщение отправлено.','Thank you! Your message has been sent.'))
+  }catch{
+    status('failed',copy('Не удалось подтвердить отправку. Текст сохранён в форме. Попробуйте ещё раз.','Delivery could not be confirmed. Your message is still here. Please try again.'))
+  }finally{
+    clearTimeout(timeout)
+    send.disabled=false
+    form.querySelectorAll('input,textarea,select').forEach(field=>field.disabled=false)
+  }
+})
+render()
+
+// The studio owns document navigation. Keep an underlying form or game dialog intact.
+const papers = {
+  'site-privacy': ['Политика конфиденциальности сайта', 'Website privacy policy'],
+  'personal-data-consent': ['Согласие на обработку персональных данных', 'Consent to personal data processing'],
+  'russian-checkers-privacy': ['Политика конфиденциальности «Шашек»', 'Russian Checkers privacy policy'],
+  'meme-clicker-privacy': ['Политика конфиденциальности «Мем Кликера»', 'Meme Clicker privacy policy']
+}
+const reader = $('#reader')
+const scrollArea = $('#paper-scroll')
+const paperBody = reader.querySelector('article')
+const contents = $('#paper-contents')
+const currentPaper = () => location.hash.slice(1)
+const isPaper = key => Object.hasOwn(papers,key)
+const paperDepth = () => history.state?.paperDepth || 0
+const paperOffsets = new Map()
+
+function drawPaper(key,language,offset=0){
+  const game = games.find(g=>g.policy===key)
+  const english = language==='en'
+  reader.dataset.doc=key
+  scrollArea.lang=language
+  $('#paper-title').textContent=papers[key][english?1:0]
+  const date=$('#paper-date')
+  date.textContent=game
+    ?(english?'English translation · Select RU for the original':'')
+    :(english?'September 5, 2026':'5 сентября 2026')
+  date.hidden=!date.textContent
+  for(const button of reader.querySelectorAll('[data-paper-lang]')){
+    button.setAttribute('aria-pressed',String(button.dataset.paperLang===language))
+  }
+  paperBody.lang=language
+  paperBody.replaceChildren(document.getElementById(key+'.'+language).content.cloneNode(true))
+  contents.open=false
+  contents.querySelector('summary').textContent=english?'Contents':'Содержание'
+  const sections=[...paperBody.querySelectorAll('h2')]
+  contents.querySelector('ol').replaceChildren(...sections.map(section=>{
+    const item=document.createElement('li')
+    const button=document.createElement('button')
+    button.textContent=section.textContent.replace(/^\d+\.\s*/,'')
+    button.addEventListener('click',()=>{
+      contents.open=false
+      section.tabIndex=-1
+      section.focus({preventScroll:true})
+      section.scrollIntoView({block:'start'})
+    })
+    item.append(button)
+    return item
+  }))
+  const related=$('#related')
+  related.hidden=!game
+  if(game){
+    related.firstElementChild.textContent=english?'Website privacy policy':'Политика сайта'
+    related.lastElementChild.textContent=english?'Game on RuStore ↗':'Игра в RuStore ↗'
+    related.lastElementChild.href=storeApps[game.id][0]
+  }
+  $('#paper-return').textContent=feedback.open?copy('Вернуться к форме','Back to form')
+    :detail.open?copy('Вернуться к игре','Back to game'):copy('Вернуться на сайт','Back to site')
+  if(!reader.open)reader.showModal()
+  scrollArea.scrollTop=offset
+}
+function openPaper(key){
+  const language=reader.open?paperBody.lang:lang
+  if(reader.open)paperOffsets.set(paperDepth(),scrollArea.scrollTop)
+  else paperOffsets.clear()
+  const depth=reader.open?paperDepth()+1:1
+  paperOffsets.delete(depth)
+  history.pushState({paperDepth:depth,language},'','#'+key)
+  drawPaper(key,language)
+  $('#paper-back').focus({preventScroll:true})
+}
+function syncPaper(){
+  const key=currentPaper()
+  if(!isPaper(key)){
+    if(reader.open)reader.close()
+    return
+  }
+  if(!paperDepth()){
+    // A standalone document URL also needs a safe way back to this studio.
+    history.replaceState(null,'',location.href.split('#')[0])
+    openPaper(key)
+    return
+  }
+  const changed=reader.open
+  drawPaper(key,history.state.language||lang,paperOffsets.get(paperDepth())||0)
+  if(changed)$('#paper-back').focus({preventScroll:true})
+}
+function leavePapers(){
+  if(paperDepth())history.go(-paperDepth())
+  else reader.close()
+}
+document.addEventListener('click',event=>{
+  const link=event.target.closest('a[href^="#"]')
+  if(!link||!isPaper(link.hash.slice(1))||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+  event.preventDefault()
+  openPaper(link.hash.slice(1))
+})
+reader.querySelector('.langs').addEventListener('click',event=>{
+  const language=event.target.dataset.paperLang
+  if(!language||language===paperBody.lang)return
+  history.replaceState({...history.state,language},'')
+  drawPaper(currentPaper(),language)
+})
+$('#paper-back').addEventListener('click',()=>history.back())
+$('#paper-return').addEventListener('click',leavePapers)
+$('#paper-top').addEventListener('click',()=>{
+  scrollArea.scrollTop=0
+  scrollArea.focus({preventScroll:true})
+})
+reader.querySelector('.close').addEventListener('click',leavePapers)
+reader.addEventListener('cancel',e=>{
+  e.preventDefault()
+  leavePapers()
+})
+reader.addEventListener('click',e=>{
+  if(e.target!==reader)return
+  const box=reader.getBoundingClientRect()
+  if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)leavePapers()
+})
+window.addEventListener('popstate',syncPaper)
+syncPaper()
+</script>
 </body>
 </html>
